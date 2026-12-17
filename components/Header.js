@@ -2,7 +2,7 @@
 /* Site header: a glass capsule over the hero that becomes one full-width glass bar after scrolling.
    Dark glass over dark areas (anything marked data-dark, and the hero), light glass over paper.
    Below 1240px the whole header is the capsule and the Projects links move into the phone menu.
-   Props: home (links point at sections of this page), current ('about' | 'apartments' | 'villas' | 'projects' = a project page: Projects lit, no row marked), light (start in light glass). */
+   Props: home (links point at sections of this page), current ('about' | 'apartments' | 'villas' | 'projects' | 'faq'), light (start in light glass). */
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import MobileMenu from './MobileMenu';
@@ -69,7 +69,7 @@ export default function Header({ home = false, current = '', light = false }) {
   const ddOpen = v => { clearTimeout(ddT.current); setDd(v); };
   const hover = typeof window !== 'undefined' && matchMedia('(hover: hover)').matches;
 
-  const link = 'relative inline-flex items-center gap-2 px-[18px] py-2.5 rounded-full whitespace-nowrap transition-[background-color,color] duration-[350ms] ease-lux hover:bg-(--hov)';
+  const link = 'relative inline-flex items-center gap-2 px-[15px] py-2.5 rounded-full whitespace-nowrap transition-[background-color,color] duration-[350ms] ease-lux hover:bg-(--hov)';
   const lit = scr
     ? "after:content-[''] after:absolute after:left-1/2 after:bottom-px after:size-1 after:rounded-full after:bg-brass-lt after:-translate-x-1/2 after:shadow-[0_0_10px_2px_rgba(201,168,119,.7)]"
     : 'bg-(--chip-bg) text-(--chip-fg) hover:bg-(--chip-bg)';
@@ -132,6 +132,7 @@ export default function Header({ home = false, current = '', light = false }) {
           <NavA id="process">Process</NavA>
           <NavA id="partners">Builders</NavA>
           <NavA id="reviews">Reviews</NavA>
+          <Link href="/faq" className={`${link} ${current === 'faq' ? lit : ''}`}>FAQs</Link>
         </nav>
 
         <div className="justify-self-end flex gap-2.5 tab:gap-2 items-center">

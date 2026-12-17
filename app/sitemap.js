@@ -9,6 +9,7 @@ export default function sitemap() {
     { url: `${SITE_URL}/apartments`, lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${SITE_URL}/villas`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${SITE_URL}/about`, lastModified: now, changeFrequency: 'monthly', priority: 0.85 },
+    { url: `${SITE_URL}/faq`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
   ];
 
   const corridorRoutes = seoCollectionSlugs().map(slug => ({

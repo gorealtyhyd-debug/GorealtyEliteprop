@@ -65,7 +65,10 @@ export default function MobileMenu({ open, onClose, home, current }) {
         </div>
         <Row href={h('process')} icon={<I><circle cx="5.5" cy="6" r="2" /><circle cx="5.5" cy="18" r="2" /><path d="M5.5 8v8M10 6h10M10 12h7M10 18h10" /></I>}>Our process</Row>
         <Row href={h('partners')} icon={<I d="M12 3.5 14.4 8.4l5.3.8-3.9 3.8.9 5.3L12 15.8l-4.7 2.5.9-5.3-3.9-3.8 5.3-.8z" />}>Builders</Row>
-        <div className="mb-7"><Row href={h('reviews')} icon={<I d="M4.5 5.5h15v10h-8l-4.5 3.8V15.5H4.5z" />}>Reviews</Row></div>
+        <Row href={h('reviews')} icon={<I d="M4.5 5.5h15v10h-8l-4.5 3.8V15.5H4.5z" />}>Reviews</Row>
+        <div className="mb-7">
+          <Row href="/faq" page="faq" icon={<I><circle cx="12" cy="12" r="8.5" /><path d="M9.6 9.4a2.5 2.5 0 0 1 4.7 1.2c0 1.6-2.3 2-2.3 3.4" /><circle cx="12" cy="16.8" r=".6" fill="currentColor" /></I>}>FAQs</Row>
+        </div>
         <div className="mt-auto -mx-[22px] min-[600px]:-mx-10 px-[22px] min-[600px]:px-10 pt-[22px] pb-[calc(24px+env(safe-area-inset-bottom))] bg-ink text-paper">
           <h3 className="font-display font-light text-[26px] leading-[1.1]">Looking for a home? <em className="text-brass-lt">Talk to us.</em></h3>
           <div className="flex gap-2.5 mt-4 text-[10.5px] tracking-[.18em] uppercase">

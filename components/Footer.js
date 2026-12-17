@@ -4,7 +4,7 @@ import { SEO_COLLECTIONS } from '@/lib/seoCollections';
 
 export default function Footer({ home = false, credit = 'Film and representative photography: Pexels · Project photographs © respective developers', className = '' }) {
   const h = id => (home ? '#' : '/#') + id;
-  const explore = [['/about', 'About'], home && [h('cities'), 'Cities'], ['/apartments', 'Apartments'], ['/villas', 'Villas'], [h('process'), 'Process'], [h('reviews'), 'Reviews']].filter(Boolean);
+  const explore = [['/about', 'About'], home && [h('cities'), 'Cities'], ['/apartments', 'Apartments'], ['/villas', 'Villas'], [h('process'), 'Process'], [h('reviews'), 'Reviews'], ['/faq', 'FAQs']].filter(Boolean);
   const follow = [['https://www.instagram.com/gorealtyhub', 'Instagram'], ['https://youtube.com/@gorealtyhyderabad', 'YouTube'], ['https://www.facebook.com/gorealtyhyd', 'Facebook'], ['https://wa.me/919989860099', 'WhatsApp']];
   const H4 = ({ children }) => <h4 className="font-normal text-[10px] tracking-[.3em] uppercase text-paper mb-[18px]">{children}</h4>;
   return (

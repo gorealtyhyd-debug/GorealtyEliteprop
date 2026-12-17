@@ -59,6 +59,12 @@ export default function Faq() {
               <p className="mt-3 text-[15.5px] leading-[1.75] text-ink-mid">{item.a}</p>
             </details>
           ))}
+          <div className="py-5 flex items-center justify-between gap-4">
+            <span className="text-[13.5px] text-ink-mid">Buying, selling, RERA, home loans, taxes, NRI &amp; Vastu</span>
+            <Link href="/faq" className="text-[11px] tracking-[.2em] uppercase text-ink border-b border-ink/40 pb-0.5 hover:border-ink whitespace-nowrap shrink-0">
+              All Real Estate FAQs →
+            </Link>
+          </div>
         </Reveal>
       </div>
     </section>
