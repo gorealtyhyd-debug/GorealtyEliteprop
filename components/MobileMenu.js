@@ -2,6 +2,7 @@
 /* Phone and tablet menu (design M3): paper rows with sand icon chips, Projects opens into Apartments and Villas, navy contact block. */
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+import { openEnquireModal } from './EnquireModal';
 
 const I = ({ d, className = 'size-[18px]', children }) => (
   <svg viewBox="0 0 24 24" aria-hidden="true" className={`ico ${className}`}>{d ? <path d={d} /> : children}</svg>
@@ -69,7 +70,7 @@ export default function MobileMenu({ open, onClose, home, current }) {
           <h3 className="font-display font-light text-[26px] leading-[1.1]">Looking for a home? <em className="text-brass-lt">Talk to us.</em></h3>
           <div className="flex gap-2.5 mt-4 text-[10.5px] tracking-[.18em] uppercase">
             <a href="tel:+919989860099" className="flex-1 flex items-center justify-center gap-2 h-[46px] rounded-full bg-paper text-ink"><I className="size-4" d="M5 4.5h3.2l1.6 4-2 1.3a10.5 10.5 0 0 0 6.4 6.4l1.3-2 4 1.6V19a1.6 1.6 0 0 1-1.7 1.5C10.5 20 4 13.5 3.5 6.2A1.6 1.6 0 0 1 5 4.5z" />Call</a>
-            <a href={h('enquire')} onClick={onClose} className="flex-1 flex items-center justify-center gap-2 h-[46px] rounded-full text-paper border border-[rgba(251,248,242,.35)]"><I className="size-4"><rect x="3.5" y="5.5" width="17" height="13" rx="2" /><path d="m4.5 7 7.5 6 7.5-6" /></I>Enquire</a>
+            <button type="button" onClick={() => { onClose(); openEnquireModal(); }} className="flex-1 flex items-center justify-center gap-2 h-[46px] rounded-full text-paper border border-[rgba(251,248,242,.35)]"><I className="size-4"><rect x="3.5" y="5.5" width="17" height="13" rx="2" /><path d="m4.5 7 7.5 6 7.5-6" /></I>Enquire</button>
           </div>
         </div>
       </nav>

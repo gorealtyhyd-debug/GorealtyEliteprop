@@ -1,5 +1,6 @@
 import { Cormorant_Garamond, Jost } from 'next/font/google';
 import SmoothScroll from '@/components/SmoothScroll';
+import EnquireModal from '@/components/EnquireModal';
 import './globals.css';
 
 const cormorant = Cormorant_Garamond({ variable: '--font-cormorant', subsets: ['latin'], weight: ['300', '400', '500'], style: ['normal', 'italic'], display: 'swap' });
@@ -17,6 +18,7 @@ export default function RootLayout({ children }) {
       <body>
         <SmoothScroll />
         {children}
+        <EnquireModal />
       </body>
     </html>
   );

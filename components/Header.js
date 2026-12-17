@@ -6,6 +6,7 @@
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import MobileMenu from './MobileMenu';
+import { openEnquireModal } from './EnquireModal';
 import { useMedia } from './useMedia';
 
 /* glass colours for each state; desktop and tablet differ a little (tablet glass is the whole header) */
@@ -137,7 +138,7 @@ export default function Header({ home = false, current = '', light = false }) {
           <a href="tel:+919989860099" aria-label="Call +91 99898 60099" className={`grid place-items-center ${roundBtn}`}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" className="size-4"><path d={PHONE} /></svg>
           </a>
-          <a href={h('enquire')} className="inline-flex items-center justify-center rounded-full uppercase whitespace-nowrap h-[46px] px-6 text-[11px] tracking-[.2em] bg-(--chip-bg) text-(--chip-fg) transition-colors duration-[400ms] phone:hidden">Enquire now</a>
+          <button type="button" onClick={() => openEnquireModal()} className="inline-flex items-center justify-center rounded-full uppercase whitespace-nowrap h-[46px] px-6 text-[11px] tracking-[.2em] bg-(--chip-bg) text-(--chip-fg) transition-colors duration-[400ms] phone:hidden">Enquire now</button>
           <button type="button" aria-label="Open menu" onClick={() => setMenu(true)} className={`hidden tab:inline-flex items-center justify-center ${roundBtn}`}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" className="size-[18px]"><path d="M3 8h18M3 16h18" /></svg>
           </button>
