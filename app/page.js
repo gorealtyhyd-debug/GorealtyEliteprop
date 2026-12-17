@@ -15,7 +15,7 @@ import HomeMotion from '@/components/home/HomeMotion';
 export default function Home() {
   return (
     <>
-      <link rel="preload" as="image" href="/assets/video/project-poster.jpg" />
+      <link rel="preload" as="image" href="/assets/video/hero-poster.jpg" />
       <Header home />
       <main id="top">
         <Hero />

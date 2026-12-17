@@ -8,8 +8,7 @@ export default function Film({ name, className = '' }) {
   useEffect(() => {
     const v = ref.current;
     if (!v || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const big = screen.width * (devicePixelRatio || 1) > 1920 && !(navigator.connection && navigator.connection.saveData);
-    v.src = `/assets/video/${name}-${big ? 'uhd' : 'hd'}.mp4`;
+    v.src = `/assets/video/${name}-hd.mp4`;
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { threshold: .1 });
     io.observe(v);
     return () => io.disconnect();

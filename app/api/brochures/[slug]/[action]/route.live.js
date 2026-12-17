@@ -9,7 +9,7 @@ import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { ROOT, PUB, SLUG, toolsAllowed, json, notFound } from '@/lib/localTools';
 
-const PY = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
+const PY = process.platform === 'win32' ? 'python' : 'python3';
 
 export async function POST(req, ctx) {
   if (!toolsAllowed(req)) return notFound();

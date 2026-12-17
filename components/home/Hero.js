@@ -50,9 +50,9 @@ export default function Hero() {
       className="relative min-h-[min(100svh,940px)] flex items-center justify-center overflow-hidden bg-ink-deep text-paper isolate
         after:content-[''] after:absolute after:inset-0 after:-z-1 after:bg-[linear-gradient(to_top,rgba(12,22,40,.88),rgba(12,22,40,.66)_50%,rgba(12,22,40,.7))]">
       <div ref={media} className="absolute inset-0 -z-2 will-change-transform">
-        <img className="absolute inset-0 size-full object-cover" src="/assets/video/project-poster.jpg" alt="" aria-hidden="true" fetchPriority="high" />
-        <video ref={vid} className="absolute inset-0 size-full object-cover" autoPlay muted loop playsInline preload="auto" poster="/assets/video/project-poster.jpg" aria-label="Aerial film of luxury towers at dusk">
-          <source src="/assets/video/project-hd.mp4" type="video/mp4" />
+        <img className="absolute inset-0 size-full object-cover" src="/assets/video/hero-poster.jpg" alt="" aria-hidden="true" fetchPriority="high" />
+        <video ref={vid} className="absolute inset-0 size-full object-cover" autoPlay muted loop playsInline preload="auto" poster="/assets/video/hero-poster.jpg" aria-label="Aerial film of luxury towers at dusk">
+          <source src="/assets/video/hero.mp4" type="video/mp4" />
         </video>
       </div>
       <div ref={inner} className="relative w-full max-w-[1040px] pt-[112px] pb-[72px] px-gx flex flex-col items-center text-center">
