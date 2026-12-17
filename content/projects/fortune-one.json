@@ -1,0 +1,414 @@
+{
+ "slug": "fortune-one",
+ "name": "Fortune One",
+ "type": "apartments",
+ "loc": "",
+ "title": "Fortune One: 4 BHK, floor plans and price — GoRealty",
+ "description": "Fortune One is a residential project by Sri Sreenivasa Constructions in Hyderabad, with 4 BHK homes of 3,130 – 7,333 sft across 1 tower (G+13) on 3.2 acres.",
+ "hero": {
+  "img": "/assets/projects/fortune-one/p019-020.jpeg",
+  "alt": "Fortune One",
+  "rep": false,
+  "crumb": "Fortune One",
+  "h1": "Fortune One",
+  "h1Size": "clamp(68px,10.5vw,156px)",
+  "by": "by Sri Sreenivasa Constructions · Hyderabad",
+  "pt": {
+   "href": "#gallery",
+   "img": "/assets/projects/fortune-one/p005-003.jpeg",
+   "icon": "img",
+   "label": "See photos"
+  },
+  "facts": [
+   [
+    "Homes",
+    "4 BHK"
+   ],
+   [
+    "Size",
+    "3,130 – 7,333 sft"
+   ],
+   [
+    "Possession",
+    "May 2025"
+   ],
+   [
+    "Price",
+    "On request"
+   ]
+  ],
+  "acts": [
+   {
+    "href": "/#enquire",
+    "label": "Book a visit"
+   },
+   {
+    "href": "#plans",
+    "label": "Floor plans",
+    "icon": "plan",
+    "o": true
+   }
+  ]
+ },
+ "overview": {
+  "img": "/assets/projects/fortune-one/p006-004.jpeg",
+  "rep": false,
+  "name": "Fortune One",
+  "about": "Fortune One is a residential project by Sri Sreenivasa Constructions in Hyderabad, with 4 BHK homes of 3,130 – 7,333 sft across 1 tower (G+13) on 3.2 acres.",
+  "rows": [
+   [
+    "Configuration",
+    "4 BHK"
+   ],
+   [
+    "Home sizes",
+    "3,130 – 7,333 sft"
+   ],
+   [
+    "Possession",
+    "May 2025"
+   ],
+   [
+    "Developer",
+    "Sri Sreenivasa Constructions"
+   ],
+   [
+    "Towers",
+    "1"
+   ],
+   [
+    "Floors",
+    "G+13"
+   ],
+   [
+    "Land",
+    "3.2 acres"
+   ],
+   [
+    "Homes",
+    "180"
+   ],
+   [
+    "Approved by",
+    "GHMC"
+   ],
+   [
+    "RERA",
+    "P02500001139"
+   ]
+  ],
+  "plans": null,
+  "bkc": {
+   "img": "/assets/projects/fortune-one/p019-020.jpeg",
+   "fs": 32,
+   "builder": "Sri Sreenivasa Constructions"
+  },
+  "brochure": {
+   "href": "/assets/projects/fortune-one/brochure.pdf",
+   "download": "fortune-one-brochure.pdf"
+  }
+ },
+ "plans": {
+  "count": 10,
+  "units": [
+   {
+    "label": "Plan, page 11",
+    "sub": "4 BHK · 4,015 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/p011-012.jpeg",
+      "alt": "Floor plan: Plan, page 11, 4,015 sft",
+      "lazy": false
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 12",
+    "sub": "4 BHK · 3,130 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/p012-013.jpeg",
+      "alt": "Floor plan: Plan, page 12, 3,130 sft",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 13",
+    "sub": "4 BHK · 3,160 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/p013-014.jpeg",
+      "alt": "Floor plan: Plan, page 13, 3,160 sft",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 14",
+    "sub": "4 BHK · 4,015 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/p014-015.jpeg",
+      "alt": "Floor plan: Plan, page 14, 4,015 sft",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 20",
+    "sub": "4 BHK",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/p020-021.jpeg",
+      "alt": "Floor plan: Plan, page 20",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 22",
+    "sub": "4 BHK",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/p022-023.jpeg",
+      "alt": "Floor plan: Plan, page 22",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 24",
+    "sub": "4 BHK",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/p024-025.jpeg",
+      "alt": "Floor plan: Plan, page 24",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 32",
+    "sub": "4 BHK",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/page-032.jpg",
+      "alt": "Floor plan: Plan, page 32",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 33",
+    "sub": "4 BHK · 7,333 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/page-033.jpg",
+      "alt": "Floor plan: Plan, page 33, 7,333 sft",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 34",
+    "sub": "4 BHK",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/fortune-one/page-034.jpg",
+      "alt": "Floor plan: Plan, page 34",
+      "lazy": true
+     }
+    ]
+   }
+  ],
+  "note": "Plans and sizes as in the developer’s brochure; confirm the final plan and area with our team before booking."
+ },
+ "walk": null,
+ "price": {
+  "units": [
+   {
+    "sft": 4015,
+    "home": "Plan, page 11 · 4 BHK",
+    "bhk": "4 BHK"
+   },
+   {
+    "sft": 3130,
+    "home": "Plan, page 12 · 4 BHK",
+    "bhk": "4 BHK"
+   },
+   {
+    "sft": 3160,
+    "home": "Plan, page 13 · 4 BHK",
+    "bhk": "4 BHK"
+   },
+   {
+    "sft": 4015,
+    "home": "Plan, page 14 · 4 BHK",
+    "bhk": "4 BHK"
+   },
+   {
+    "sft": 7333,
+    "home": "Plan, page 33 · 4 BHK",
+    "bhk": "4 BHK"
+   }
+  ],
+  "rate": 10000,
+  "min": 3000,
+  "gst": true,
+  "label": "Sample rate, for layout only"
+ },
+ "gallery": [
+  {
+   "src": "/assets/projects/fortune-one/p019-020.jpeg",
+   "cap": "From the brochure, page 19",
+   "alt": "Fortune One, photo 1",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/fortune-one/p005-003.jpeg",
+   "cap": "From the brochure, page 5",
+   "alt": "Fortune One, photo 2",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/fortune-one/p006-004.jpeg",
+   "cap": "From the brochure, page 6",
+   "alt": "Fortune One, photo 3",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/fortune-one/p007-005.jpeg",
+   "cap": "From the brochure, page 7",
+   "alt": "Fortune One, photo 4",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p008-006.jpeg",
+   "cap": "From the brochure, page 8",
+   "alt": "Fortune One, photo 5",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p009-009.jpeg",
+   "cap": "From the brochure, page 9",
+   "alt": "Fortune One, photo 6",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p010-010.jpeg",
+   "cap": "From the brochure, page 10",
+   "alt": "Fortune One, photo 7",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p010-011.jpeg",
+   "cap": "From the brochure, page 10",
+   "alt": "Fortune One, photo 8",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p015-016.jpeg",
+   "cap": "From the brochure, page 15",
+   "alt": "Fortune One, photo 9",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p016-017.jpeg",
+   "cap": "From the brochure, page 16",
+   "alt": "Fortune One, photo 10",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p017-018.jpeg",
+   "cap": "From the brochure, page 17",
+   "alt": "Fortune One, photo 11",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p018-019.jpeg",
+   "cap": "From the brochure, page 18",
+   "alt": "Fortune One, photo 12",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p021-022.jpeg",
+   "cap": "From the brochure, page 21",
+   "alt": "Fortune One, photo 13",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/fortune-one/p023-024.jpeg",
+   "cap": "From the brochure, page 23",
+   "alt": "Fortune One, photo 14",
+   "lazy": true
+  }
+ ],
+ "amenities": {
+  "kind": "list",
+  "items": [
+   "Clubhouse",
+   "Restaurant",
+   "Spa",
+   "Gym",
+   "Yoga",
+   "Meditation",
+   "Play Area",
+   "Garden",
+   "Cricket",
+   "Banquet",
+   "Amphitheater",
+   "Senior Citizen",
+   "Library",
+   "Party Hall",
+   "Multipurpose Hall",
+   "Creche",
+   "Salon",
+   "Aerobics",
+   "Tennis",
+   "Table Tennis",
+   "Indoor Games",
+   "Chess",
+   "Conference",
+   "Theatre"
+  ]
+ },
+ "master": {
+  "kind": "one",
+  "img": "/assets/projects/fortune-one/f037.jpg",
+  "w": 1600,
+  "h": 1024,
+  "alt": "Fortune One master plan"
+ },
+ "location": {
+  "h": [
+   "Where it ",
+   "is."
+  ],
+  "addr": "Hyderabad",
+  "title": "Map showing Fortune One",
+  "q": "Fortune One, Hyderabad",
+  "z": 16
+ },
+ "mbar": "https://wa.me/919989860099?text=Hello%20GoRealty%2C%20I%20would%20like%20details%20of%20Fortune%20One."
+}

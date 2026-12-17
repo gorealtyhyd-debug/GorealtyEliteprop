@@ -1,0 +1,110 @@
+@import "tailwindcss";
+/* class names are only looked for in app/, components/ and lib/ (not the copied site files) */
+@source not "../public";
+@source not "../brochures";
+@source not "../brochure-kit";
+@source not "../tools";
+/* page-area styles (part of the same Tailwind build, so @utility, @keyframes and @theme work there) */
+@import "./styles/home.css";
+@import "./styles/listing.css";
+@import "./styles/about.css";
+@import "./styles/project.css";
+
+/* ---------------- GoRealty design tokens ----------------
+   Colours, fonts and easing used across the site. Use them as Tailwind classes:
+   bg-paper, text-ink, border-line, font-display, ease-lux, px-gx ... */
+@theme {
+  --color-paper: #FBF8F2;
+  --color-paper-2: #F3EEE5;
+  --color-sand: #E8DECD;
+  --color-ink: #15233D;
+  --color-ink-deep: #0C1628;
+  --color-ink-night: #081020;
+  --color-ink-mid: #5B6476;
+  --color-ink-soft: #8A919E;
+  --color-brass: #A98B5D;
+  --color-brass-lt: #C9A877;
+  --color-brass-glow: #E9D3A8;
+  --color-rera: #3E9B6B;
+  --color-line: rgba(21, 35, 61, .14);
+  --color-line-lt: rgba(251, 248, 242, .18);
+
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-jost), "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --ease-lux: cubic-bezier(.2, .7, .2, 1);
+  --ease-sheet: cubic-bezier(.22, 1, .36, 1);
+
+  /* page gutter: px-gx, mx-gx ... */
+  --spacing-gx: clamp(20px, 5vw, 72px);
+}
+
+/* header states, set by components/Header.js: lt = light glass over paper, scr = scrolled bar, nscr = not scrolled */
+@custom-variant lt (&:where([data-lt="true"], [data-lt="true"] *));
+@custom-variant dk (&:where([data-lt="false"], [data-lt="false"] *));
+@custom-variant scr (&:where([data-scr="true"], [data-scr="true"] *));
+@custom-variant nscr (&:where([data-scr="false"], [data-scr="false"] *));
+@custom-variant hover-device (@media (hover: hover));
+@custom-variant touch (@media (hover: none));
+@custom-variant tab (@media (max-width: 1240px));
+@custom-variant desk (@media (min-width: 1241px));
+/* phones; declared after tab so phone rules win where both apply */
+@custom-variant phone (@media (max-width: 560px));
+
+/* the glass capsule (header pieces); colours come from --g-bg, --g-bd, --g-sh set on the header */
+@utility glass {
+  background: var(--g-bg);
+  border: 1px solid var(--g-bd);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: var(--g-sh);
+  transition: background .4s, border-color .4s, box-shadow .4s;
+}
+@utility no-glass {
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+/* small chevron drawn with two borders */
+@utility chev {
+  width: 6px;
+  height: 6px;
+  border-right: 1.3px solid;
+  border-bottom: 1.3px solid;
+}
+@utility ico {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  html:not(.lenis) { scroll-behavior: smooth; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+  .lenis.lenis-stopped { overflow: hidden; }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img, video { display: block; max-width: 100%; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-brass-lt); outline-offset: 3px; }
+  [hidden] { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

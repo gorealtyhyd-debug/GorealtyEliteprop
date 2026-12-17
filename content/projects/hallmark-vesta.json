@@ -1,0 +1,265 @@
+{
+ "slug": "hallmark-vesta",
+ "name": "Hallmark Vesta",
+ "type": "apartments",
+ "loc": "Ghanpur",
+ "title": "Hallmark Vesta, Ghanpur: 2 BHK, floor plans and price — GoRealty",
+ "description": "Hallmark Vesta is a residential project by Hallmark Builders in Ghanpur, Hyderabad, with 2 BHK homes across 1 tower (G+29) on 47 acres.",
+ "hero": {
+  "img": "/assets/projects/hallmark-vesta/p002-002.jpeg",
+  "alt": "Hallmark Vesta",
+  "rep": false,
+  "crumb": "Hallmark Vesta",
+  "h1": "Hallmark Vesta",
+  "h1Size": "clamp(56px,8.2vw,118px)",
+  "by": "by Hallmark Builders · Ghanpur, Hyderabad",
+  "pt": {
+   "href": "#gallery",
+   "img": "/assets/projects/hallmark-vesta/p002-003.jpeg",
+   "icon": "img",
+   "label": "See photos"
+  },
+  "facts": [
+   [
+    "Homes",
+    "2 BHK"
+   ],
+   [
+    "Size",
+    "On request"
+   ],
+   [
+    "Possession",
+    "December 2023"
+   ],
+   [
+    "Price",
+    "On request"
+   ]
+  ],
+  "acts": [
+   {
+    "href": "/#enquire",
+    "label": "Book a visit"
+   },
+   {
+    "href": "#plans",
+    "label": "Floor plans",
+    "icon": "plan",
+    "o": true
+   }
+  ]
+ },
+ "overview": {
+  "img": "/assets/projects/hallmark-vesta/p003-004.jpeg",
+  "rep": false,
+  "name": "Hallmark Vesta",
+  "about": "Hallmark Vesta is a residential project by Hallmark Builders in Ghanpur, Hyderabad, with 2 BHK homes across 1 tower (G+29) on 47 acres.",
+  "rows": [
+   [
+    "Configuration",
+    "2 BHK"
+   ],
+   [
+    "Home sizes",
+    "On request"
+   ],
+   [
+    "Possession",
+    "December 2023"
+   ],
+   [
+    "Location",
+    "Ghanpur"
+   ],
+   [
+    "Developer",
+    "Hallmark Builders"
+   ],
+   [
+    "Towers",
+    "1"
+   ],
+   [
+    "Floors",
+    "G+29"
+   ],
+   [
+    "Land",
+    "47 acres"
+   ],
+   [
+    "Homes",
+    "222"
+   ],
+   [
+    "Approved by",
+    "HMDA"
+   ],
+   [
+    "RERA",
+    "P01100002121"
+   ]
+  ],
+  "plans": null,
+  "bkc": {
+   "img": "/assets/projects/hallmark-vesta/p002-002.jpeg",
+   "fs": 32,
+   "builder": "Hallmark Builders"
+  },
+  "brochure": {
+   "href": "/assets/projects/hallmark-vesta/brochure.pdf",
+   "download": "hallmark-vesta-brochure.pdf"
+  }
+ },
+ "plans": {
+  "count": 2,
+  "units": [
+   {
+    "label": "Plan, page 12",
+    "sub": "2 BHK",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/hallmark-vesta/page-012.jpg",
+      "alt": "Floor plan: Plan, page 12",
+      "lazy": false
+     }
+    ]
+   },
+   {
+    "label": "Plan, page 15",
+    "sub": "2 BHK",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/hallmark-vesta/page-015.jpg",
+      "alt": "Floor plan: Plan, page 15",
+      "lazy": true
+     }
+    ]
+   }
+  ],
+  "note": "Plans and sizes as in the developer’s brochure; confirm the final plan and area with our team before booking."
+ },
+ "walk": null,
+ "price": null,
+ "gallery": [
+  {
+   "src": "/assets/projects/hallmark-vesta/p002-002.jpeg",
+   "cap": "From the brochure, page 2",
+   "alt": "Hallmark Vesta, photo 1",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p002-003.jpeg",
+   "cap": "From the brochure, page 2",
+   "alt": "Hallmark Vesta, photo 2",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p003-004.jpeg",
+   "cap": "From the brochure, page 3",
+   "alt": "Hallmark Vesta, photo 3",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p003-005.jpeg",
+   "cap": "From the brochure, page 3",
+   "alt": "Hallmark Vesta, photo 4",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p004-006.jpeg",
+   "cap": "From the brochure, page 4",
+   "alt": "Hallmark Vesta, photo 5",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p004-007.jpeg",
+   "cap": "From the brochure, page 4",
+   "alt": "Hallmark Vesta, photo 6",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p005-008.jpeg",
+   "cap": "From the brochure, page 5",
+   "alt": "Hallmark Vesta, photo 7",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p005-009.jpeg",
+   "cap": "From the brochure, page 5",
+   "alt": "Hallmark Vesta, photo 8",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p006-010.jpeg",
+   "cap": "From the brochure, page 6",
+   "alt": "Hallmark Vesta, photo 9",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p007-011.jpeg",
+   "cap": "From the brochure, page 7",
+   "alt": "Hallmark Vesta, photo 10",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p007-012.jpeg",
+   "cap": "From the brochure, page 7",
+   "alt": "Hallmark Vesta, photo 11",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p008-016.jpeg",
+   "cap": "From the brochure, page 8",
+   "alt": "Hallmark Vesta, photo 12",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p010-018.jpeg",
+   "cap": "From the brochure, page 10",
+   "alt": "Hallmark Vesta, photo 13",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/hallmark-vesta/p010-019.jpeg",
+   "cap": "From the brochure, page 10",
+   "alt": "Hallmark Vesta, photo 14",
+   "lazy": true
+  }
+ ],
+ "amenities": {
+  "kind": "list",
+  "items": [
+   "Spa",
+   "Play Area",
+   "Swimming Pool",
+   "Meditation",
+   "Supermarket",
+   "Garden",
+   "Golf"
+  ]
+ },
+ "master": {
+  "kind": "one",
+  "img": "/assets/projects/hallmark-vesta/p018-036.png",
+  "w": 4096,
+  "h": 1439,
+  "alt": "Hallmark Vesta master plan"
+ },
+ "location": {
+  "h": [
+   "In ",
+   "Ghanpur."
+  ],
+  "addr": "Ghanpur, Hyderabad",
+  "title": "Map showing Hallmark Vesta",
+  "q": "Hallmark Vesta, Ghanpur, Hyderabad",
+  "z": 16
+ },
+ "mbar": "https://wa.me/919989860099?text=Hello%20GoRealty%2C%20I%20would%20like%20details%20of%20Hallmark%20Vesta."
+}

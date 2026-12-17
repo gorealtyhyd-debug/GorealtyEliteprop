@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Brochure review — GoRealty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBF8F2;--ink:#15233D;--mid:#5B6476;--line:rgba(21,35,61,.14);--brass:#A98B5D;--ok:#2f7a4b;--bad:#b3412f}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Jost,system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;display:flex;gap:14px;align-items:center;padding:12px 22px;background:var(--ink);color:#fff}header h1{font:400 26px "Cormorant Garamond",serif;margin:0 auto 0 0}
+select,input,textarea,button{font:inherit;color:inherit}header select{padding:7px 10px;border-radius:9px;border:0;color:var(--ink)}
+.bt{padding:9px 18px;border-radius:99px;border:1px solid currentColor;background:none;cursor:pointer}.bt.p{background:#E9D3A8;color:var(--ink);border-color:#E9D3A8}.bt:disabled{opacity:.5}
+main{max-width:1500px;margin:0 auto;padding:22px}h2{font:400 30px "Cormorant Garamond",serif;margin:30px 0 6px}.note{color:var(--mid);font-size:13.5px;margin:0 0 14px}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px 18px}.facts label{display:grid;gap:4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mid)}
+.facts input,.facts textarea,td input,td select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;text-transform:none;letter-spacing:0;color:var(--ink);font-size:15px}
+.facts .wide{grid-column:1/-1}.alt{font-size:12px;text-transform:none;letter-spacing:0;color:var(--mid)}.alt button{border:0;background:#efe9dd;border-radius:99px;padding:1px 8px;margin:2px 3px 0 0;cursor:pointer;font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px 6px 3px 12px}.chips span button{border:0;background:none;cursor:pointer;color:var(--bad)}
+table{width:100%;border-collapse:collapse}td,th{padding:6px;border-bottom:1px solid var(--line);vertical-align:middle;text-align:left}th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);font-weight:400}td img{width:110px;height:76px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:8px;cursor:zoom-in}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;position:relative}.card img{display:block;width:100%;height:150px;object-fit:cover;cursor:zoom-in;background:#eee}
+.card.drawing img{object-fit:contain}.card .m{padding:8px 10px;display:grid;gap:6px;font-size:12.5px;color:var(--mid)}.card select{padding:5px 8px;border-radius:8px;border:1px solid var(--line);background:#fff}
+.card.skip{opacity:.45}.card[data-t=gallery]{outline:3px solid #8fb38f}.card[data-t=master_plan]{outline:3px solid #8fa6c8}.card[data-t=floor_plan]{outline:3px solid #d0a96b}.card[data-t=hero]{outline:3px solid #c06a50}
+.card .no{position:absolute;left:8px;top:8px;background:rgba(21,35,61,.75);color:#fff;border-radius:99px;padding:1px 8px;font-size:12px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}.bar button{padding:5px 12px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer}.bar button[aria-pressed=true]{background:var(--ink);color:#fff}
+#log{white-space:pre-wrap;background:#0C1628;color:#dfe6ef;border-radius:12px;padding:14px;font:12.5px/1.5 Consolas,monospace;display:none;max-height:300px;overflow:auto}
+dialog{border:0;padding:0;max-width:96vw;max-height:94vh;background:#fff}dialog img{display:block;max-width:96vw;max-height:94vh}dialog::backdrop{background:rgba(12,22,40,.8)}
+.empty{padding:60px;text-align:center;color:var(--mid)}code{background:#efe9dd;padding:1px 6px;border-radius:6px}
+</style></head><body>
+<header><h1>Brochure review</h1><select id="pick" aria-label="Project"></select><a id="view" class="bt" target="_blank" style="color:#fff;text-decoration:none;display:none">Open page</a><button class="bt" id="save" style="color:#fff">Save</button><button class="bt p" id="build">Save and build page</button></header>
+<main id="app"><p class="empty">Loading…</p></main>
+<dialog id="zoom"><img alt=""></dialog>
+<script>
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const TAGS = { hero: 'Hero (main photo)', gallery: 'Gallery', floor_plan: 'Floor plan', master_plan: 'Master plan', location: 'Location map', amenities: 'Amenities', other_plan: 'Other plan', skip: 'Leave out' };
+const FIELDS = [['name', 'Project name'], ['builder', 'Builder'], ['type', 'Type (apartment / villa)'], ['config', 'Configuration, e.g. 3 & 4 BHK'], ['locality', 'Locality'], ['city', 'City'], ['rera', 'RERA number'], ['possession', 'Possession (YYYY-MM)'], ['approval', 'Approved by'], ['towers', 'Towers'], ['floors', 'Floors, e.g. G+35'], ['acres', 'Land, acres'], ['total_units', 'Total homes'], ['rate_psf', 'Rate per sft (₹)'], ['address', 'Address (for the map)', 'wide'], ['description', 'About the project (shown on the page)', 'wide', 'area']];
+const FOUND = { config: 'config', rera: 'rera', floors: 'floors', acres: 'acres', towers: 'towers', total_units: 'units_total', possession: 'possession', address: 'address' };
+let P = null, slug = new URLSearchParams(location.search).get('p'), filter = 'all';
+const src = f => `brochures/${slug}/${f}`;
+async function init() {
+  const idx = await fetch('brochures/index.json').then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  const names = Object.keys(idx); if (!names.length) { $('#app').innerHTML = '<p class="empty">No brochures imported yet. Run <code>python brochure-kit/import_brochure.py "C:\\path\\to\\project folder"</code> first.</p>'; return; }
+  if (!slug || !idx[slug]) slug = names[names.length - 1];
+  $('#pick').innerHTML = names.map(s => `<option value="${s}"${s === slug ? ' selected' : ''}>${esc(idx[s].name)}${idx[s].status === 'built' ? ' ✓' : ''}</option>`).join('');
+  $('#pick').onchange = e => { location.search = '?p=' + e.target.value; };
+  P = await fetch(src('project.json') + '?t=' + Date.now()).then(r => r.json()); draw();
+}
+function draw() {
+  const F = P.facts, f = P.found || {};
+  $('#view').style.display = P.status === 'built' ? '' : 'none'; $('#view').href = P.page || '#';
+  const items = [...P.pages.map(p => ({ ...p, kind: 'page', key: 'p' + p.n, img: p.thumb, big: p.hi || p.file, label: `Page ${p.n}` })), ...P.images.map((im, i) => ({ ...im, kind: 'image', key: 'i' + i, img: im.file, big: im.file, label: im.stock ? 'Stock photo' : im.from_folder ? 'From folder' : `Picture, page ${im.page}` }))];
+  const shown = items.filter(x => filter === 'all' || (filter === 'images' ? x.kind === 'image' : filter === 'pages' ? x.kind === 'page' : x.tag === filter));
+  $('#app').innerHTML = `
+  <h2>${esc(F.name)}</h2><p class="note">From <code>${esc(P.source_folder)}</code>, imported ${esc(P.imported)}. Check every value: they were read from the brochure text and Atlas. Small grey buttons are other values found, with their page.</p>
+  <div class="facts">${FIELDS.map(([k, l, w, t]) => `<label class="${w || ''}">${l}${t ? `<textarea rows="3" data-f="${k}">${esc(F[k])}</textarea>` : `<input data-f="${k}" value="${esc(F[k])}">`}${(f[FOUND[k]] || []).length > 1 || ((f[FOUND[k]] || [])[0] && String(f[FOUND[k]][0].value) !== String(F[k])) ? `<span class="alt">${f[FOUND[k]].slice(0, 8).map(v => `<button type="button" data-use="${k}" data-v="${esc(v.value)}">${esc(v.value)} · p${v.page}</button>`).join('')}</span>` : ''}</label>`).join('')}
+    <label>Show price on the page<select data-f="show_price"><option value="false">No, “on request”</option><option value="true"${F.show_price ? ' selected' : ''}>Yes, from the rate above</option></select></label>
+    <label class="wide">Amenities<div class="chips">${(F.amenities || []).map((a, i) => `<span>${esc(a)}<button type="button" data-delam="${i}" aria-label="Remove">×</button></span>`).join('')}<input id="addam" placeholder="Add one and press Enter" style="width:220px"></div></label></div>
+  <h2>Homes and floor plans</h2><p class="note">One row per home type. The plan picture is shown on the page; change it by typing a picture number from the list below, e.g. <code>images/p012-031.jpg</code> or <code>pages/hi-012.png</code>.</p>
+  <table><thead><tr><th>Plan</th><th>Name</th><th>BHK</th><th>Size, sft</th><th>Facing</th><th>Plan picture</th><th></th></tr></thead><tbody>${P.units.map((u, i) => `<tr><td><img src="${src(u.plan)}" data-z="${src(u.plan)}" alt=""></td><td><input data-u="${i}" data-k="label" value="${esc(u.label)}"></td><td><input data-u="${i}" data-k="bhk" value="${esc(u.bhk)}"></td><td><input data-u="${i}" data-k="sft" inputmode="numeric" value="${esc(u.sft)}"></td><td><input data-u="${i}" data-k="facing" value="${esc(u.facing)}"></td><td><input data-u="${i}" data-k="plan" value="${esc(u.plan)}"></td><td><button class="bt" data-delu="${i}">Remove</button></td></tr>`).join('')}</tbody></table>
+  <div class="bar"><button id="addu">Add a home type</button><span class="note" style="margin:0">Sizes found in the text: ${(f.sizes || []).slice(0, 14).map(v => v.value + ' (p' + v.page + ')').join(', ') || 'none'}</span></div>
+  <h2>Pages and pictures</h2><p class="note">Pick what each one is. Gallery pictures appear in the order shown; mark one as Hero for the top of the page. Click a picture to see it large.</p>
+  <div class="bar">${[['all', 'All'], ['images', 'Pictures'], ['pages', 'Pages'], ...Object.entries(TAGS)].map(([k, l]) => `<button data-filter="${k}" aria-pressed="${k === filter}">${l} (${k === 'all' ? items.length : items.filter(x => k === 'images' ? x.kind === 'image' : k === 'pages' ? x.kind === 'page' : x.tag === k).length})</button>`).join('')}</div>
+  <div class="grid">${shown.map(x => `<div class="card ${x.drawing ? 'drawing' : ''} ${x.tag === 'skip' ? 'skip' : ''}" data-t="${x.tag}"><span class="no">${x.kind === 'page' ? 'p' + x.n : '#'}</span><img loading="lazy" src="${src(x.img)}" data-z="${src(x.big)}" alt=""><div class="m"><span>${esc(x.label)} · ${x.w}×${x.h}${x.whole_page ? ' · whole page' : ''}${x.original === false && !x.whole_page ? ' · converted' : ''}${x.credit ? ' · ' + esc(x.credit) : ''}</span><select data-key="${x.key}">${Object.entries(TAGS).map(([k, l]) => `<option value="${k}"${x.tag === k ? ' selected' : ''}>${l}</option>`).join('')}${TAGS[x.tag] ? '' : `<option value="${x.tag}" selected>${x.tag}</option>`}</select><code style="font-size:11px">${esc(x.kind === 'page' ? (x.hi || x.file) : x.file)}</code></div></div>`).join('')}</div>
+  <pre id="log"></pre>`;
+}
+const read = () => { $$('[data-f]').forEach(e => { const k = e.dataset.f; let v = e.value; if (k === 'show_price') v = v === 'true'; else if (['towers', 'total_units', 'rate_psf'].includes(k)) v = v === '' ? '' : +v || v; P.facts[k] = v; }); $$('[data-u]').forEach(e => { const u = P.units[+e.dataset.u], k = e.dataset.k; u[k] = k === 'sft' ? (+e.value || null) : e.value; }); };
+document.addEventListener('change', e => { const k = e.target.dataset.key; if (!k) return; read(); const n = +k.slice(1); if (k[0] === 'p') P.pages.find(p => p.n === n).tag = e.target.value; else P.images[n].tag = e.target.value; if (e.target.value === 'hero') [...P.pages, ...P.images].forEach(x => { if (x.tag === 'hero' && x !== (k[0] === 'p' ? P.pages.find(p => p.n === n) : P.images[n])) x.tag = 'gallery'; }); draw(); });
+document.addEventListener('click', e => { const t = e.target;
+  if (t.dataset.z) { $('#zoom img').src = t.dataset.z; $('#zoom').showModal(); return; } if (t.closest('#zoom')) { $('#zoom').close(); return; }
+  if (t.dataset.use) { $(`[data-f="${t.dataset.use}"]`).value = t.dataset.v; return; }
+  if (t.dataset.filter) { read(); filter = t.dataset.filter; draw(); return; }
+  if (t.dataset.delam) { read(); P.facts.amenities.splice(+t.dataset.delam, 1); draw(); return; }
+  if (t.dataset.delu) { read(); P.units.splice(+t.dataset.delu, 1); draw(); return; }
+  if (t.id === 'addu') { read(); P.units.push({ label: 'Type ' + String.fromCharCode(65 + P.units.length), bhk: '', sft: null, facing: '', plan: (P.images.find(i => i.tag === 'floor_plan') || P.pages.find(p => p.tag === 'floor_plan') || {}).file || '' }); draw(); } });
+document.addEventListener('keydown', e => { if (e.target.id === 'addam' && e.key === 'Enter' && e.target.value.trim()) { read(); (P.facts.amenities = P.facts.amenities || []).push(e.target.value.trim()); draw(); $('#addam').focus(); } });
+async function save() { read(); const r = await fetch(`api/brochures/${slug}/save`, { method: 'POST', body: JSON.stringify(P) }); if (!r.ok) throw new Error('Save failed (' + r.status + '). Is the site running with serve.py?'); }
+$('#save').onclick = async () => { try { await save(); $('#save').textContent = 'Saved ✓'; setTimeout(() => $('#save').textContent = 'Save', 1500); } catch (e) { alert(e.message); } };
+$('#build').onclick = async () => { const b = $('#build'); b.disabled = true; b.textContent = 'Building…'; const log = $('#log'); log.style.display = 'block'; log.textContent = 'Saving and building…';
+  try { await save(); const r = await fetch(`api/brochures/${slug}/build`, { method: 'POST' }).then(r => r.json()); log.textContent = r.log || ''; if (r.ok) { P = await fetch(src('project.json') + '?t=' + Date.now()).then(r => r.json()); draw(); $('#log').style.display = 'block'; $('#log').textContent = r.log; open(P.page, '_blank'); } } catch (e) { log.textContent = e.message; }
+  b.disabled = false; b.textContent = 'Save and build page'; };
+init();
+</script></body></html>

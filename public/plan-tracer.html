@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Plan tracer — GoRealty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FBF8F2;--ink:#15233D;--mid:#5B6476;--line:rgba(21,35,61,.14);--brass:#A98B5D}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.45 Jost,system-ui,sans-serif;display:grid;grid-template-rows:auto 1fr;overflow:hidden}
+header{display:flex;gap:10px;align-items:center;padding:10px 16px;background:var(--ink);color:#fff;flex-wrap:wrap}header h1{font:400 24px "Cormorant Garamond",serif;margin:0 auto 0 0}
+select,input,button{font:inherit;color:inherit}header select{padding:6px 8px;border-radius:8px;border:0;color:var(--ink)}
+.bt{padding:7px 15px;border-radius:99px;border:1px solid currentColor;background:none;cursor:pointer}.bt.p{background:#E9D3A8;color:var(--ink);border-color:#E9D3A8}.bt:disabled{opacity:.45}
+main{display:grid;grid-template-columns:minmax(0,1fr) 360px;min-height:0}
+.stage{position:relative;overflow:auto;background:#e9e6df;cursor:crosshair}.stage.panning{cursor:grab}
+.board{position:relative;transform-origin:0 0}.board img{display:block;user-select:none;-webkit-user-drag:none}.board svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.tools{position:sticky;top:10px;left:10px;z-index:3;display:inline-flex;flex-wrap:wrap;gap:6px;margin:10px;padding:6px;border-radius:14px;background:rgba(251,248,242,.95);box-shadow:0 10px 30px -14px rgba(12,22,40,.5);max-width:calc(100% - 20px)}
+.tools button{padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer}.tools button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.tools .sep{width:1px;background:var(--line);margin:0 2px}
+aside{overflow:auto;border-left:1px solid var(--line);padding:14px 16px 40px;background:#fff}
+aside h2{font:400 22px "Cormorant Garamond",serif;margin:16px 0 6px}.note{color:var(--mid);font-size:12.5px;margin:0 0 8px}
+.room{border:1px solid var(--line);border-radius:12px;padding:8px 10px;margin:0 0 6px;display:grid;grid-template-columns:1fr 1fr auto;gap:5px}.room.sel{border-color:var(--brass);box-shadow:inset 3px 0 0 var(--brass)}
+.room input,.room select{width:100%;padding:5px 7px;border:1px solid var(--line);border-radius:8px;font-size:13px}.room .x{border:0;background:none;color:#b3412f;cursor:pointer;font-size:16px}
+.item{display:flex;justify-content:space-between;align-items:center;font-size:13px;padding:3px 0;border-bottom:1px solid var(--line)}.item input{width:58px;padding:2px 5px;border:1px solid var(--line);border-radius:6px}.item button{border:0;background:none;color:#b3412f;cursor:pointer}
+#preview{background:var(--paper);border:1px solid var(--line);border-radius:12px;aspect-ratio:1;overflow:hidden}#preview svg{width:100%;height:100%}
+#scale{font-size:13px;padding:8px 10px;border-radius:10px;background:#f3eee5}#scale.bad{background:#f7e1dc}
+#log{white-space:pre-wrap;background:#0C1628;color:#dfe6ef;border-radius:10px;padding:10px;font:12px/1.45 Consolas,monospace;max-height:220px;overflow:auto;display:none}
+.help{font-size:12.5px;color:var(--mid);line-height:1.55}.help b{color:var(--ink)}
+dialog{border:0;border-radius:16px;padding:18px;box-shadow:0 30px 60px -20px rgba(12,22,40,.6)}dialog label{display:grid;gap:3px;margin:0 0 10px;font-size:12px;color:var(--mid)}dialog input,dialog select{padding:7px 9px;border:1px solid var(--line);border-radius:8px;font-size:15px;color:var(--ink)}
+</style></head><body>
+<header><h1>Plan tracer</h1><select id="pick" aria-label="Project"></select><select id="unit" aria-label="Home type"></select><button class="bt" id="save" style="color:#fff">Save</button><button class="bt p" id="make">Save and make 3D</button><a class="bt" id="back" style="color:#fff;text-decoration:none">Review screen</a></header>
+<main><div class="stage" id="stage"><div class="tools" role="toolbar" aria-label="Tools">
+  <button data-tool="room" aria-pressed="true" title="Drag a box on the inside of a room's walls">Room</button><button data-tool="door" title="Click on a wall">Door</button><button data-tool="slide" title="Click on the wall to a balcony">Sliding door</button><button data-tool="open" title="Click on a wall: an opening with no door">Opening</button><button data-tool="win" title="Click on an outer wall">Window</button><button data-tool="main" title="Click on the outer wall">Main door</button><button data-tool="erase" title="Click a door, window or room to remove it">Remove</button>
+  <span class="sep"></span><button id="undo" title="Undo (Ctrl+Z)">Undo</button><button data-z="1.25">+</button><button data-z=".8">−</button><button data-z="fit">Fit</button></div>
+  <div class="board" id="board"><img id="img" alt="Floor plan"><svg id="ov"></svg></div></div>
+<aside>
+  <p class="help"><b>How to trace.</b> 1) <b>Room</b>: drag a box over each room, on the <i>inside</i> of its walls, leaving the wall gap between rooms just as the plan shows. Type the room's printed size (e.g. 11'0" x 11'6"): the sizes set the scale. Rooms that touch with no gap become one open space. 2) Click on walls to add <b>doors</b>, <b>sliding doors</b> (to balconies), <b>openings</b> and <b>windows</b>, and the <b>main door</b>. The preview below updates as you go. Hold <b>Space</b> and drag to move around; scroll with Ctrl to zoom.</p>
+  <div id="scale"></div>
+  <h2>Preview</h2><div id="preview"></div><p class="note" id="stats"></p>
+  <h2>Rooms</h2><div id="rooms"></div>
+  <h2>Doors and windows</h2><div id="items"></div>
+  <pre id="log"></pre>
+</aside></main>
+<dialog id="dlg"><form method="dialog"><label>Room type<select id="dk"></select></label><label>Name shown on the plan (optional)<input id="dn" placeholder="e.g. Bedroom 2"></label><label>Printed size (optional, sets the scale)<input id="dd" placeholder="11'0&quot; x 11'6&quot;"></label><div style="display:flex;gap:8px;justify-content:flex-end"><button class="bt" value="cancel">Cancel</button><button class="bt p" value="ok">Add room</button></div></form></dialog>
+<script src="assets/js/plan-runtime.js"></script><script src="kit/trace-to-plan.js"></script>
+<script>
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const KINDS = Object.entries(TRACE.LABEL), COL = { living: '#e3b65b', dining: '#e3b65b', living_dining: '#e3b65b', drawing: '#e3b65b', family: '#e3b65b', kitchen: '#c98a5a', bedroom: '#7fa0c9', master: '#5b7fb8', bath: '#6bb3b0', dressing: '#9a8fc9', utility: '#a6a6a6', balcony: '#7fb36b', deck: '#7fb36b', ledge: '#bbb', foyer: '#d8c27a', passage: '#d8cfb9', puja: '#e0a0a0', study: '#8fb3c9', staff: '#b3a08f', store: '#bbb' };
+$('#dk').innerHTML = KINDS.map(([k, l]) => `<option value="${k}">${l}</option>`).join('');
+let slug = new URLSearchParams(location.search).get('p'), u = +(new URLSearchParams(location.search).get('u') || 0), P, T, tool = 'room', zoom = 1, hist = [], sel = -1, space = false, drag = null;
+const W = { door: 3, slide: 6, open: 4, win: 4, main: 4 };
+async function init() {
+  const idx = await fetch('brochures/index.json').then(r => r.ok ? r.json() : {}).catch(() => ({})), names = Object.keys(idx);
+  if (!names.length) { document.body.innerHTML = '<p style="padding:40px">Import a brochure first (python brochure-kit/import_brochure.py "folder").</p>'; return; }
+  if (!slug || !idx[slug]) slug = names[names.length - 1];
+  $('#pick').innerHTML = names.map(s => `<option value="${s}"${s === slug ? ' selected' : ''}>${esc(idx[s].name)}</option>`).join(''); $('#pick').onchange = e => location.search = `?p=${e.target.value}`;
+  $('#back').href = 'brochure-review.html?p=' + slug;
+  P = await fetch(`brochures/${slug}/project.json?t=${Date.now()}`).then(r => r.json());
+  if (!P.units.length) { document.body.innerHTML = '<p style="padding:40px">This project has no home types yet. Add them in the review screen.</p>'; return; }
+  u = Math.min(u, P.units.length - 1);
+  $('#unit').innerHTML = P.units.map((x, i) => `<option value="${i}"${i === u ? ' selected' : ''}>${esc(x.label)}${x.sft ? ' · ' + x.sft + ' sft' : ''}${x.trace ? ' ✓' : ''}</option>`).join(''); $('#unit').onchange = e => location.search = `?p=${slug}&u=${e.target.value}`;
+  const U = P.units[u]; T = U.trace || { img: U.plan, rooms: [], doors: [], wins: [], main: null, north: 0 }; if (!T.img) T.img = U.plan;
+  const img = $('#img'); img.onload = () => { T.iw = img.naturalWidth; T.ih = img.naturalHeight; $('#ov').setAttribute('viewBox', `0 0 ${T.iw} ${T.ih}`); fit(); draw(); }; img.src = `brochures/${slug}/${T.img}`;
+}
+const snap = () => hist.push(JSON.stringify(T)), undo = () => { if (hist.length) { T = JSON.parse(hist.pop()); draw(); } };
+function fit() { const st = $('#stage'); zoom = Math.min((st.clientWidth - 20) / T.iw, (st.clientHeight - 70) / T.ih); setZoom(zoom); }
+function setZoom(z) { zoom = Math.max(.2, Math.min(6, z)); const b = $('#board'); b.style.width = T.iw * zoom + 'px'; b.style.height = T.ih * zoom + 'px'; $('#img').style.width = '100%'; $('#img').style.height = '100%'; }
+const pt = e => { const r = $('#board').getBoundingClientRect(); return [(e.clientX - r.left) / zoom, (e.clientY - r.top) / zoom]; };
+function draw() {
+  const sw = 2 / zoom; let s = '';
+  T.rooms.forEach((r, i) => { const [a, b, c, d] = r.r, x = Math.min(a, c), y = Math.min(b, d), w = Math.abs(c - a), h = Math.abs(d - b), col = COL[r.kind] || '#999';
+    s += `<rect data-room="${i}" x="${x}" y="${y}" width="${w}" height="${h}" fill="${col}" fill-opacity="${i === sel ? .35 : .22}" stroke="${col}" stroke-width="${i === sel ? sw * 2 : sw}"/><text x="${x + w / 2}" y="${y + h / 2}" text-anchor="middle" font-size="${13 / zoom}" fill="#15233D" style="paint-order:stroke;stroke:#fff;stroke-width:${3 / zoom}px">${esc(r.name || TRACE.LABEL[r.kind])}</text>`; });
+  const mk = (p, col, lbl, i, kind) => `<g data-item="${kind}:${i}"><circle cx="${p[0]}" cy="${p[1]}" r="${8 / zoom}" fill="${col}" stroke="#fff" stroke-width="${2 / zoom}"/><text x="${p[0]}" y="${p[1] - 11 / zoom}" text-anchor="middle" font-size="${11 / zoom}" fill="${col}" style="paint-order:stroke;stroke:#fff;stroke-width:${3 / zoom}px">${lbl}</text></g>`;
+  (T.doors || []).forEach((d, i) => s += mk(d.p, d.kind === 'slide' ? '#2b8a8a' : d.kind === 'open' ? '#8a6d2b' : '#c0392b', d.kind === 'slide' ? 'slide' : d.kind === 'open' ? 'open' : 'door', i, 'door'));
+  (T.wins || []).forEach((d, i) => s += mk(d.p, '#2c6fbf', 'window', i, 'win')); if (T.main) s += mk(T.main.p, '#6b3fa0', 'MAIN', 0, 'main');
+  if (drag && drag.cur) { const [a, b] = drag.p0, [c, d] = drag.cur; s += `<rect x="${Math.min(a, c)}" y="${Math.min(b, d)}" width="${Math.abs(c - a)}" height="${Math.abs(d - b)}" fill="#A98B5D" fill-opacity=".2" stroke="#A98B5D" stroke-dasharray="${6 / zoom}" stroke-width="${sw}"/>`; }
+  $('#ov').innerHTML = s;
+  $('#rooms').innerHTML = T.rooms.map((r, i) => `<div class="room ${i === sel ? 'sel' : ''}" data-ri="${i}"><select data-rk="${i}">${KINDS.map(([k, l]) => `<option value="${k}"${k === r.kind ? ' selected' : ''}>${l}</option>`).join('')}</select><input data-rn="${i}" value="${esc(r.name)}" placeholder="Name"><button class="x" data-rx="${i}" aria-label="Remove room">×</button><input data-rd="${i}" value="${esc(r.dims)}" placeholder="Printed size, e.g. 11'0&quot; x 11'6&quot;" style="grid-column:1/3"></div>`).join('') || '<p class="note">No rooms yet. Pick Room and drag a box over a room.</p>';
+  const it = [...(T.doors || []).map((d, i) => ['door', i, d]), ...(T.wins || []).map((d, i) => ['win', i, d]), ...(T.main ? [['main', 0, T.main]] : [])];
+  $('#items').innerHTML = it.map(([k, i, d]) => `<div class="item"><span>${k === 'win' ? 'Window' : k === 'main' ? 'Main door' : d.kind === 'slide' ? 'Sliding door' : d.kind === 'open' ? 'Opening' : 'Door'}</span><span>width <input data-w="${k}:${i}" value="${d.w || W[k === 'door' ? (d.kind || 'door') : k]}" inputmode="decimal"> ft <button data-ix="${k}:${i}" aria-label="Remove">×</button></span></div>`).join('') || '<p class="note">None yet.</p>';
+  preview();
+}
+let pv = 0; function preview() { clearTimeout(pv); pv = setTimeout(() => { const sc = TRACE.scaleOf(T), el = $('#scale'); el.className = sc.from === 'default' ? 'bad' : ''; el.innerHTML = sc.from === 'default' ? '<b>Scale unknown.</b> Type the printed size of at least two rooms.' : `<b>Scale</b> ${sc.sx.toFixed(1)} × ${sc.sz.toFixed(1)} pixels per foot, from ${sc.from}.${Math.abs(Math.log(sc.sx / sc.sz)) > .12 ? ' The two directions differ a lot: check the room sizes typed.' : ''}`;
+  if (!T.rooms.length) { $('#preview').innerHTML = ''; $('#stats').textContent = ''; return; } try { const pl = TRACE.build(T); $('#preview').innerHTML = makePlan(pl).svg(); const area = pl.rooms.filter(r => r[0]).reduce((a, r) => a + (r[3] - r[1]) * (r[4] - r[2]), 0); $('#stats').textContent = `${pl.W.toFixed(0)} × ${pl.H.toFixed(0)} ft overall · rooms ${Math.round(area)} sq ft${P.units[u].sft ? ' (brochure: ' + P.units[u].sft + ' sft sale area)' : ''} · ${pl.doors.length} doors · ${pl.wins.length} windows · ${Object.keys(pl.walk.stops).length} walk stops`; } catch (e) { $('#stats').textContent = 'Preview: ' + e.message; } }, 120); }
+/* drawing */
+const stage = $('#stage');
+stage.addEventListener('pointerdown', e => { if (e.target.closest('.tools') || !T || !T.iw) return; if (space || e.button === 1) { drag = { pan: true, x: e.clientX, y: e.clientY, sl: stage.scrollLeft, st: stage.scrollTop }; stage.setPointerCapture(e.pointerId); return; } if (e.button) return; const p = pt(e);
+  if (tool === 'room') { drag = { p0: p, cur: null }; stage.setPointerCapture(e.pointerId); return; }
+  if (tool === 'erase') { const g = e.target.closest('[data-item]'), r = e.target.closest('[data-room]'); snap(); if (g) { const [k, i] = g.dataset.item.split(':'); if (k === 'door') T.doors.splice(+i, 1); else if (k === 'win') T.wins.splice(+i, 1); else T.main = null; } else if (r) T.rooms.splice(+r.dataset.room, 1); else hist.pop(); draw(); return; }
+  const r = e.target.closest('[data-room]'); if (r && !['door', 'slide', 'open', 'win', 'main'].includes(tool)) { sel = +r.dataset.room; draw(); return; }
+  snap(); const P0 = p.map(v => Math.round(v)); if (tool === 'win') (T.wins = T.wins || []).push({ p: P0, w: W.win }); else if (tool === 'main') T.main = { p: P0, w: W.main }; else (T.doors = T.doors || []).push({ p: P0, w: W[tool], kind: tool }); draw(); });
+stage.addEventListener('pointermove', e => { if (!drag) return; if (drag.pan) { stage.scrollLeft = drag.sl - (e.clientX - drag.x); stage.scrollTop = drag.st - (e.clientY - drag.y); return; } drag.cur = pt(e); draw(); });
+stage.addEventListener('pointerup', e => { if (!drag) return; const d = drag; drag = null; if (d.pan || !d.cur) { draw(); return; } const [a, b] = d.p0, [c, f] = d.cur; if (Math.abs(c - a) < 8 || Math.abs(f - b) < 8) { draw(); return; }
+  const dlg = $('#dlg'); $('#dn').value = ''; $('#dd').value = ''; dlg.showModal(); dlg.onclose = () => { if (dlg.returnValue !== 'ok') { draw(); return; } snap(); T.rooms.push({ name: $('#dn').value.trim(), kind: $('#dk').value, r: [a, b, c, f].map(v => Math.round(v)), dims: $('#dd').value.trim() }); sel = T.rooms.length - 1; draw(); }; });
+stage.addEventListener('wheel', e => { if (!e.ctrlKey) return; e.preventDefault(); setZoom(zoom * (e.deltaY < 0 ? 1.12 : .89)); draw(); }, { passive: false });
+addEventListener('keydown', e => { if (e.code === 'Space' && !/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) { space = true; stage.classList.add('panning'); e.preventDefault(); } if ((e.ctrlKey || e.metaKey) && e.key === 'z' && !/INPUT/.test(e.target.tagName)) { e.preventDefault(); undo(); } if (e.key === 'Delete' && sel >= 0 && !/INPUT|SELECT/.test(e.target.tagName)) { snap(); T.rooms.splice(sel, 1); sel = -1; draw(); } });
+addEventListener('keyup', e => { if (e.code === 'Space') { space = false; stage.classList.remove('panning'); } });
+$$('[data-tool]').forEach(b => b.onclick = () => { tool = b.dataset.tool; $$('[data-tool]').forEach(x => x.setAttribute('aria-pressed', x === b)); });
+$$('[data-z]').forEach(b => b.onclick = () => { b.dataset.z === 'fit' ? fit() : setZoom(zoom * +b.dataset.z); draw(); }); $('#undo').onclick = undo;
+document.addEventListener('change', e => { const t = e.target, i = +(t.dataset.rk ?? t.dataset.rn ?? t.dataset.rd ?? -1); if (t.dataset.rk) { snap(); T.rooms[i].kind = t.value; draw(); } else if (t.dataset.rn !== undefined) { snap(); T.rooms[i].name = t.value.trim(); draw(); } else if (t.dataset.rd !== undefined) { snap(); T.rooms[i].dims = t.value.trim(); draw(); } else if (t.dataset.w) { const [k, j] = t.dataset.w.split(':'), v = +t.value || null; snap(); (k === 'door' ? T.doors[+j] : k === 'win' ? T.wins[+j] : T.main).w = v; draw(); } });
+document.addEventListener('click', e => { const t = e.target; if (t.dataset.rx) { snap(); T.rooms.splice(+t.dataset.rx, 1); sel = -1; draw(); } else if (t.dataset.ix) { const [k, j] = t.dataset.ix.split(':'); snap(); if (k === 'door') T.doors.splice(+j, 1); else if (k === 'win') T.wins.splice(+j, 1); else T.main = null; draw(); } else if (t.closest('[data-ri]') && !/INPUT|SELECT|BUTTON/.test(t.tagName)) { sel = +t.closest('[data-ri]').dataset.ri; draw(); } });
+async function save() { P.units[u].trace = T; const r = await fetch(`api/brochures/${slug}/save`, { method: 'POST', body: JSON.stringify(P) }); if (!r.ok) throw new Error('Could not save (is serve.py running?)'); }
+$('#save').onclick = async () => { try { await save(); $('#save').textContent = 'Saved ✓'; setTimeout(() => $('#save').textContent = 'Save', 1400); } catch (e) { alert(e.message); } };
+$('#make').onclick = async () => { const b = $('#make'), log = $('#log'); try { TRACE.build(T); } catch (e) { alert('The trace is not complete yet: ' + e.message); return; } b.disabled = true; log.style.display = 'block'; log.textContent = 'Saving…';
+  try { await save(); const r = await fetch(`api/brochures/${slug}/make3d?u=${u}`, { method: 'POST' }).then(r => r.json()); const t0 = Date.now();
+    const poll = async () => { const t = await fetch(r.log + '?t=' + Date.now()).then(x => x.ok ? x.text() : '').catch(() => ''); log.textContent = t || 'Starting…'; log.scrollTop = 1e9; if (/Done\.|failed|could not|not running|longer than|came out black|Traceback/.test(t) || Date.now() - t0 > 20 * 60e3) { b.disabled = false; if (/Done\./.test(t)) log.textContent += '\nNow build the page in the review screen.'; return; } setTimeout(poll, 2500); }; poll(); } catch (e) { log.textContent = e.message; b.disabled = false; } };
+addEventListener('resize', () => draw());
+init();
+</script></body></html>

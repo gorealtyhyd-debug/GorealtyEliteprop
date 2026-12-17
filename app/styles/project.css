@@ -1,0 +1,98 @@
+/* project pages: only what Tailwind utilities in the JSX cannot say well (keyframes, @utility helpers, third-party markup). Owned by the project port. */
+
+/* pulsing rings: amenity pins and walkthrough markers */
+@keyframes amp { to { box-shadow: 0 0 0 22px rgba(251,248,242,0) } }
+@keyframes hsp { to { box-shadow: 0 0 0 20px rgba(255,255,255,0) } }
+@keyframes wkc { 40% { opacity: .1 } }
+
+/* calculator sliders: the track fills up to --v (set inline) */
+.pj-range { -webkit-appearance: none; appearance: none; width: 100%; height: 30px; background: none; cursor: pointer; --v: 50% }
+.pj-range::-webkit-slider-runnable-track { height: 3px; border-radius: 3px; background: linear-gradient(90deg, var(--color-ink) var(--v), var(--color-sand) var(--v)) }
+.pj-range::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; margin-top: -10.5px; border-radius: 50%; background: var(--color-paper); border: 7px solid var(--color-ink); box-shadow: 0 6px 14px -4px rgba(12,22,40,.5) }
+.pj-range::-moz-range-track { height: 3px; background: var(--color-sand) }
+.pj-range::-moz-range-progress { height: 3px; background: var(--color-ink) }
+.pj-range::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: var(--color-paper); border: 7px solid var(--color-ink) }
+
+/* plan drawings (SVG strings from the plan model) and the enlarge dialog */
+.pz-in > * { margin: auto; flex: none; width: max(min(92vw, 96dvh), 860px) !important; height: auto !important }
+.pz-in > div > svg { display: block; width: 100%; height: auto }
+.pz::backdrop { background: var(--color-ink-deep) }
+
+/* ---------------- walkthrough ----------------
+   The markup inside .wk-s is driven by public/assets/js/walk.js: it fills the rooms and the little plan, adds the canvas (.wk-gl)
+   and the room markers (.wk-hs), and switches the states (.loading, .is3d, .go, .walking, .mv, .drag, .cut, .playing, .ptr). */
+.wk-s { position: relative; height: min(78vh, 760px); min-height: 520px; border-radius: 30px; overflow: hidden; background: #1a1a1c; user-select: none; -webkit-user-select: none; touch-action: pan-y; cursor: grab; isolation: isolate; -webkit-touch-callout: none }
+.wk-s.drag { cursor: grabbing }
+.wk-s:fullscreen { border-radius: 0; height: 100vh; touch-action: none }
+.wk-s:focus { outline: 0 }
+.wk-s:focus-visible { outline: 2px solid var(--color-brass-lt); outline-offset: 4px }
+.wk-s.ptr:focus-visible { outline: 0 }
+.wk-s svg.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; flex: none }
+.wk-w { position: absolute; inset: 0; overflow: hidden; background: #e9e3d8 url(/assets/img/walk/home.jpg) 50% 50% / cover no-repeat }
+@media (max-aspect-ratio: 4/5) { .wk-w { background-image: url(/assets/img/walk/home-m.jpg) } }
+.wk-s::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 2; background: linear-gradient(180deg, rgba(12,22,40,.34), transparent 16%, transparent 80%, rgba(12,22,40,.5)) }
+.wk-gl { position: absolute; inset: 0; width: 100% !important; height: 100% !important; display: block; opacity: 0; transition: opacity .9s }
+.wk-s.is3d .wk-gl { opacity: 1 }
+.wk-s.busy .wk-gl { opacity: .35; transition: opacity .2s }
+.wk-s.cut .wk-gl { animation: wkc .26s }
+.wk-hs { position: absolute; left: 0; top: 0; z-index: 3; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 8px; color: #fff; font-size: 13.5px; white-space: nowrap }
+.wk-hs i { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,.28); border: 1px solid rgba(255,255,255,.85); display: grid; place-items: center }
+.wk-hs i::after { content: ""; width: 13px; height: 13px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 0 rgba(255,255,255,.6); animation: hsp 2.2s infinite }
+.wk-hs span { padding: 5px 13px; border-radius: 99px; background: rgba(12,22,40,.62) }
+.wk-nm { position: absolute; z-index: 4; left: clamp(18px, 2.6vw, 36px); top: clamp(16px, 2.2vw, 30px); pointer-events: none }
+.wk-nm b { display: block; font-family: var(--font-display); font-weight: 300; font-size: clamp(34px, 4vw, 56px); line-height: 1 }
+.wk-tl { position: absolute; z-index: 4; right: clamp(14px, 2vw, 28px); top: clamp(14px, 2vw, 28px); display: flex; gap: 8px }
+.wk-tl button { height: 46px; min-width: 46px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; color: #fff; font-size: 14px }
+.wk-play { padding: 0 20px }
+.wk-map { position: absolute; z-index: 4; right: clamp(14px, 2vw, 28px); bottom: 96px; width: clamp(150px, 16vw, 232px); padding: 10px; border-radius: 16px }
+.wk-map > svg { width: 100%; height: auto; display: block; overflow: visible }
+.wk-map circle.st { fill: rgba(255,255,255,.75); cursor: pointer }
+.wk-map .me { fill: #E9D3A8 }
+.wk-map .cone { fill: rgba(233,211,168,.4) }
+.wk-ch { position: absolute; z-index: 4; left: 0; right: 0; bottom: 0; display: flex; gap: 8px; overflow-x: auto; padding: 6px clamp(14px, 2vw, 28px) clamp(16px, 2vw, 26px); scrollbar-width: none; touch-action: pan-x }
+.wk-ch::-webkit-scrollbar { display: none }
+.wk-ch button { flex: none; height: 46px; padding: 0 20px; border-radius: 99px; font-size: 14.5px; color: #fff; position: relative; overflow: hidden }
+.wk-ch button[aria-current=true] { background: var(--color-paper); color: var(--color-ink); border: 1px solid var(--color-paper); box-shadow: 0 14px 30px -16px rgba(0,0,0,.6) }
+.wk-ch button u { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--color-brass) }
+.wk-go { position: absolute; z-index: 5; left: clamp(14px, 2vw, 28px); bottom: 96px; display: flex; gap: 10px; opacity: 0; pointer-events: none; transition: opacity .5s }
+.wk-s.go .wk-go, .wk-s:not(.is3d) .wk-go { opacity: 1; pointer-events: auto }
+.wk-go button { height: 60px; min-width: 60px; border-radius: 99px; display: inline-flex; align-items: center; justify-content: center; gap: 12px; color: #fff; font-size: 15px; touch-action: none; user-select: none; -webkit-user-select: none; transition: background .25s, color .25s, transform .25s }
+.wk-go button:first-child { padding: 0 26px 0 22px }
+.wk-go button:active, .wk-s.walking .wk-go button:first-child { color: var(--color-ink-deep) }
+.wk-go button:active { transform: scale(.96) }
+.wk-hint { position: absolute; z-index: 4; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 12px 22px; border-radius: 99px; color: #fff; font-size: 14.5px; text-align: center; opacity: 0; transition: opacity .6s; pointer-events: none }
+.wk-hint.on { opacity: 1 }
+/* the start button over the picture; a progress ring while the home is prepared */
+.wk-st { position: absolute; inset: 0; z-index: 3; display: grid; place-content: center; justify-items: center; gap: 18px; text-align: center; background: radial-gradient(60% 60% at 50% 50%, rgba(12,22,40,.36), transparent 72%); transition: opacity .6s, visibility .6s }
+.wk-st.off { opacity: 0; visibility: hidden; pointer-events: none }
+.wk-st .rd { position: relative; width: 104px; height: 104px; border-radius: 50%; display: grid; place-items: center; background: rgba(12,22,40,.34); border: 1px solid rgba(255,255,255,.7); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); transition: background .3s }
+.wk-st:hover .rd { background: rgba(12,22,40,.5) }
+.wk-st .rd svg.i { width: 30px; height: 30px; margin-left: 4px }
+.wk-st b { font-family: var(--font-display); font-weight: 300; font-size: clamp(38px, 5vw, 68px); line-height: 1; padding: 0 16px; text-shadow: 0 2px 26px rgba(12,22,40,.55) }
+.wk-st em { font-style: normal; font-size: 16px; min-height: 1.5em; letter-spacing: .04em; text-shadow: 0 1px 12px rgba(12,22,40,.6) }
+.wk-s.loading .wk-st { cursor: progress; background: rgba(12,22,40,.5) }
+.wk-s.loading .wk-st .rd { border-color: rgba(255,255,255,.22) }
+.wk-s.loading .wk-st .rd svg { opacity: .35 }
+.wk-s.loading .wk-st .rd::after { content: ""; position: absolute; inset: -5px; border-radius: 50%; background: conic-gradient(#E9D3A8 calc(var(--p, 0) * 1%), transparent 0); -webkit-mask: radial-gradient(closest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)); mask: radial-gradient(closest-side, transparent calc(100% - 5px), #000 calc(100% - 4px)) }
+.wk-s.loading .wk-tl, .wk-s.loading .wk-ch, .wk-s.loading .wk-go, .wk-s.loading .wk-map { opacity: .45; pointer-events: none; transition: opacity .3s }
+.wk-s:not(.is3d) .wk-tl .zm, .wk-s:not(.is3d) [data-full] { display: none }
+/* glass controls: real glass whenever the picture rests, a lighter version while walking so the movement stays smooth */
+.wk-s .wk-tl button, .wk-s .wk-ch button:not([aria-current=true]), .wk-s .wk-go button, .wk-s .wk-map, .wk-s .wk-hint { background-color: rgba(12,22,40,.34); background-image: linear-gradient(180deg, rgba(255,255,255,.2), rgba(255,255,255,.05)); border: 1px solid rgba(255,255,255,.34); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 14px 30px -16px rgba(0,0,0,.6) }
+.wk-s .wk-go button:active, .wk-s.walking .wk-go button:first-child { background-color: transparent; background-image: linear-gradient(120deg, #C9A877, #E9D3A8) }
+.wk-s:not(.mv) .wk-tl button, .wk-s:not(.mv) .wk-ch button:not([aria-current=true]), .wk-s:not(.mv) .wk-go button, .wk-s:not(.mv) .wk-map, .wk-s:not(.mv) .wk-hint { -webkit-backdrop-filter: blur(18px) saturate(160%); backdrop-filter: blur(18px) saturate(160%) }
+.wk-s.mv .wk-tl button, .wk-s.mv .wk-ch button:not([aria-current=true]), .wk-s.mv .wk-go button:not(:active), .wk-s.mv .wk-map { background-color: rgba(12,22,40,.5) }
+.wk-s.mv.walking .wk-go button:first-child { background-color: transparent }
+.wk-s:not(.is3d) .wk-tl button, .wk-s:not(.is3d) .wk-ch button, .wk-s:not(.is3d) .wk-go button, .wk-s:not(.is3d) .wk-map { -webkit-backdrop-filter: none !important; backdrop-filter: none !important }
+@media (max-width: 700px) {
+  .wk-hint { width: 84%; border-radius: 18px }
+  .wk-hint span { display: none }
+  .wk-go { bottom: 88px }
+  .wk-go button { height: 56px; min-width: 56px }
+  .wk-s { height: calc(100svh - 150px); min-height: 480px; max-height: 700px; border-radius: 0; margin: 0 calc(var(--spacing-gx) * -1) }
+  .wk-map { width: 118px; bottom: 84px; padding: 7px; border-radius: 12px }
+  .wk-play span { display: none }
+  .wk-play { padding: 0 }
+  .wk-tl .zm { display: none }
+  .wk-hs i { width: 42px; height: 42px }
+}
+@media (prefers-reduced-motion: reduce) { .wk-hs i::after { animation: none } }

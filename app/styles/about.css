@@ -1,0 +1,21 @@
+/* about pages: only what Tailwind utilities in the JSX cannot say well (keyframes, @utility helpers, third-party markup). Owned by the about port. */
+@theme {
+  /* promise marquee and the brass shimmer on buttons */
+  --animate-marquee: marquee 46s linear infinite;
+  --animate-sweep: sweep 2.8s ease-in-out infinite;
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  @keyframes sweep { to { transform: translateX(320%); } }
+}
+/* brass shimmer across a button */
+@utility shim {
+  position: relative;
+  overflow: hidden;
+  &::after { content: ""; position: absolute; top: 0; bottom: 0; left: -50%; width: 36%; background: linear-gradient(100deg, transparent, rgba(201,168,119,.5), transparent); animation: var(--animate-sweep); }
+}
+/* lining figures for the big numbers */
+@utility lnum { font-feature-settings: "lnum" 1; }
+@utility tnum-lnum { font-feature-settings: "lnum" 1, "tnum" 1; }
+/* brass tick before each item of a check list */
+@utility tick {
+  &::before { content: ""; flex: none; width: 18px; height: 18px; margin-top: 2px; border-radius: 50%; background: var(--color-brass) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12.5 4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat; }
+}

@@ -1,0 +1,590 @@
+{
+ "slug": "prestige-beverly-hills",
+ "name": "Prestige Beverly Hills",
+ "type": "apartments",
+ "loc": "Kokapet",
+ "title": "Prestige Beverly Hills, Kokapet: 3 BHK, 4 BHK, floor plans and price — GoRealty",
+ "description": "Prestige Beverly Hills is a residential project by Prestige Garden Estates Pvt Ltd in Kokapet, Hyderabad, with 3 BHK, 4 BHK homes of 1,796 – 2,708 sft across 3 towers (G+35) on 5.85 acres.",
+ "hero": {
+  "img": "/assets/projects/prestige-beverly-hills/p011-007.jpeg",
+  "alt": "Prestige Beverly Hills",
+  "rep": false,
+  "crumb": "Prestige Beverly Hills",
+  "h1": "Prestige Beverly Hills",
+  "h1Size": "clamp(46px,6.4vw,92px)",
+  "by": "by Prestige Garden Estates Pvt Ltd · Kokapet, Hyderabad",
+  "pt": {
+   "href": "#gallery",
+   "img": "/assets/projects/prestige-beverly-hills/p002-001.jpeg",
+   "icon": "img",
+   "label": "See photos"
+  },
+  "facts": [
+   [
+    "Homes",
+    "3 BHK, 4 BHK"
+   ],
+   [
+    "Size",
+    "1,796 – 2,708 sft"
+   ],
+   [
+    "Possession",
+    "October 2027"
+   ],
+   [
+    "Price",
+    "On request"
+   ]
+  ],
+  "acts": [
+   {
+    "href": "/#enquire",
+    "label": "Book a visit"
+   },
+   {
+    "href": "#plans",
+    "label": "Floor plans",
+    "icon": "plan",
+    "o": true
+   }
+  ]
+ },
+ "overview": {
+  "img": "/assets/projects/prestige-beverly-hills/p003-002.jpeg",
+  "rep": false,
+  "name": "Prestige Beverly Hills",
+  "about": "Prestige Beverly Hills is a residential project by Prestige Garden Estates Pvt Ltd in Kokapet, Hyderabad, with 3 BHK, 4 BHK homes of 1,796 – 2,708 sft across 3 towers (G+35) on 5.85 acres.",
+  "rows": [
+   [
+    "Configuration",
+    "3 BHK, 4 BHK"
+   ],
+   [
+    "Home sizes",
+    "1,796 – 2,708 sft"
+   ],
+   [
+    "Possession",
+    "October 2027"
+   ],
+   [
+    "Location",
+    "Kokapet"
+   ],
+   [
+    "Developer",
+    "Prestige Garden Estates Pvt Ltd"
+   ],
+   [
+    "Towers",
+    "3"
+   ],
+   [
+    "Floors",
+    "G+35"
+   ],
+   [
+    "Land",
+    "5.85 acres"
+   ],
+   [
+    "Homes",
+    "816"
+   ],
+   [
+    "Approved by",
+    "HMDA"
+   ],
+   [
+    "RERA",
+    "P02400003715"
+   ]
+  ],
+  "plans": null,
+  "bkc": {
+   "img": "/assets/projects/prestige-beverly-hills/p011-007.jpeg",
+   "fs": 25,
+   "builder": "Prestige Garden Estates Pvt Ltd"
+  },
+  "brochure": {
+   "href": "/assets/projects/prestige-beverly-hills/brochure.pdf",
+   "download": "prestige-beverly-hills-brochure.pdf"
+  }
+ },
+ "plans": {
+  "count": 6,
+  "units": [
+   {
+    "label": "Type A",
+    "sub": "3 BHK · 1,796 sft",
+    "views": [
+     {
+      "k": "d3",
+      "label": "3D plan",
+      "img": "/assets/projects/prestige-beverly-hills/plan-0-3d.webp",
+      "alt": "3D plan: Type A",
+      "lazy": true
+     },
+     {
+      "k": "d2",
+      "label": "2D plan",
+      "svg": "<svg viewBox=\"-.5 -.5 37.82 46.25\" style=\"display:block;width:100%;height:100%\"><rect x=\"1.55\" y=\"4.75\" width=\"9.81\" height=\"11.38\" rx=\"0\" fill=\"#EBD9BD\"/><rect x=\"12.75\" y=\"4.75\" width=\"5.27\" height=\"8\" rx=\"0\" fill=\"#DDE2E4\"/><rect x=\"18.74\" y=\"4.75\" width=\"5.81\" height=\"8\" rx=\"0\" fill=\"#DDE2E4\"/><rect x=\"25.04\" y=\"4.75\" width=\"10.53\" height=\"11.38\" rx=\"0\" fill=\"#EBD9BD\"/><rect x=\"12.45\" y=\"13.25\" width=\"12.1\" height=\"3.88\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"8.94\" y=\"17.13\" width=\"22.15\" height=\"12.31\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"31.09\" y=\"17.13\" width=\"4.48\" height=\"12.31\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"1.25\" y=\"17.13\" width=\"7.32\" height=\"12.31\" rx=\"0\" fill=\"#C9A783\"/><rect x=\"18.5\" y=\"30.38\" width=\"6.54\" height=\"3.62\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"5.31\" y=\"30.5\" width=\"12.71\" height=\"13.5\" rx=\"0\" fill=\"#EBD9BD\"/><rect x=\"1.25\" y=\"30.5\" width=\"3.63\" height=\"13.5\" rx=\"0\" fill=\"#C9A783\"/><rect x=\"18.8\" y=\"34.44\" width=\"5.75\" height=\"9.56\" rx=\"0\" fill=\"#DDE2E4\"/><rect x=\"25.04\" y=\"30.38\" width=\"10.53\" height=\"8.75\" rx=\"0\" fill=\"#F1EDE4\"/><rect x=\"25.04\" y=\"39.75\" width=\"10.53\" height=\"4.25\" rx=\"0\" fill=\"#DDE2E4\"/><rect x=\"12.33\" y=\"1.25\" width=\"12.22\" height=\"2.88\" rx=\"0\" fill=\"#EDE9E1\"/><rect x=\"11.25\" y=\"13.25\" width=\"1.25\" height=\"3\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"14\" y=\"12.75\" width=\"2.5\" height=\"0.5\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"20.25\" y=\"12.75\" width=\"2.5\" height=\"0.5\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"24.5\" y=\"13.25\" width=\"0.5\" height=\"3\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"8.5\" y=\"18.5\" width=\"0.5\" height=\"9\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"15.25\" y=\"29.5\" width=\"3\" height=\"1\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"18\" y=\"37.25\" width=\"0.75\" height=\"2.5\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"5\" y=\"34.25\" width=\"0.25\" height=\"6\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"18.75\" y=\"29.5\" width=\"4\" height=\"1\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"32\" y=\"39.25\" width=\"3\" height=\"0.5\" rx=\"0\" fill=\"#F7F3EC\"/><rect x=\"35.5\" y=\"18\" width=\"0.75\" height=\"4\" rx=\"0\" fill=\"#F7F3EC\"/><path d=\"M1.25 17.63H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 18.25H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 18.87H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 19.49H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 20.11H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 20.73H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 21.35H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 21.97H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 22.59H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 23.21H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 23.83H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 24.45H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 25.07H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 25.69H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 26.31H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 26.93H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 27.55H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 28.17H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 28.79H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 29.41H8.57\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 31H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 31.62H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 32.24H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 32.86H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 33.48H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 34.1H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 34.72H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 35.34H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 35.96H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 36.58H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 37.2H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 37.82H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 38.44H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 39.06H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 39.68H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 40.3H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 40.92H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 41.54H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 42.16H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 42.78H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M1.25 43.4H4.88\" stroke=\"#6d4a2c\" stroke-opacity=\".22\" stroke-width=\".07\"/><path d=\"M2.25 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M2.95 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M3.65 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M4.35 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M5.05 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M5.75 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M6.45 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M7.15 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M7.85 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M8.55 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M9.25 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M9.95 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M10.65 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M11.35 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M25.74 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M26.44 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M27.14 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M27.84 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M28.54 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M29.24 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M29.94 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M30.64 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M31.34 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M32.04 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M32.74 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M33.44 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M34.14 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M34.84 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M35.54 4.75V16.13\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M6.01 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M6.71 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M7.41 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M8.11 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M8.81 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M9.51 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M10.21 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M10.91 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M11.61 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M12.31 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M13.01 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M13.71 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M14.41 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M15.11 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M15.81 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M16.51 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M17.21 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><path d=\"M17.91 30.5V44\" stroke=\"#7a5630\" stroke-opacity=\".13\" stroke-width=\".06\"/><g fill=\"#FBF8F2\" stroke=\"#15233D\" stroke-width=\".11\" stroke-opacity=\".72\"><rect x=\"4.91\" y=\"6.5\" width=\"6.4\" height=\"5\" rx=\"0.08\" /><rect x=\"9.71\" y=\"6.8\" width=\"1.3\" height=\"2.05\" rx=\"0.2\" /><rect x=\"9.71\" y=\"9.15\" width=\"1.3\" height=\"2.05\" rx=\"0.2\" /><rect x=\"4.91\" y=\"6.5\" width=\"4.2\" height=\"5\" rx=\"0.2\" fill=\"#A98B5D\" fill-opacity=\".3\"/><rect x=\"3.11\" y=\"5.3\" width=\"6.4\" height=\"7.4\" rx=\"0.15\" fill=\"#A98B5D\" fill-opacity=\".18\" stroke-opacity=\".2\"/><rect x=\"1.6\" y=\"14.08\" width=\"5\" height=\"2\" rx=\"0.08\" /><path d=\"M2.1 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M2.6 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M3.1 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M3.6 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M4.1 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M4.6 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M5.1 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M5.6 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M6.1 14.38v1.4\" stroke-opacity=\".35\"/><rect x=\"12.8\" y=\"4.8\" width=\"5.17\" height=\"3.04\" rx=\"0.08\" fill=\"#fff\" fill-opacity=\".35\"/><circle cx=\"15.39\" cy=\"6.32\" r=\".3\"/><rect x=\"15.97\" y=\"8.1\" width=\"2\" height=\"1.3\" rx=\"0.55\" /><rect x=\"18.79\" y=\"4.8\" width=\"5.71\" height=\"3.04\" rx=\"0.08\" fill=\"#fff\" fill-opacity=\".35\"/><circle cx=\"21.64\" cy=\"6.32\" r=\".3\"/><rect x=\"22.5\" y=\"8.1\" width=\"2\" height=\"1.3\" rx=\"0.55\" /><rect x=\"22.9\" y=\"9.5\" width=\"1.6\" height=\"3.2\" rx=\"0.08\" /><ellipse cx=\"23.7\" cy=\"11.1\" rx=\"0.51\" ry=\"0.51\"/><rect x=\"27.79\" y=\"4.8\" width=\"5\" height=\"6.4\" rx=\"0.08\" /><rect x=\"28.09\" y=\"5.1\" width=\"2.05\" height=\"1.3\" rx=\"0.2\" /><rect x=\"30.44\" y=\"5.1\" width=\"2.05\" height=\"1.3\" rx=\"0.2\" /><rect x=\"27.79\" y=\"7\" width=\"5\" height=\"4.2\" rx=\"0.2\" fill=\"#A98B5D\" fill-opacity=\".3\"/><rect x=\"26.59\" y=\"7\" width=\"7.4\" height=\"6.4\" rx=\"0.15\" fill=\"#A98B5D\" fill-opacity=\".18\" stroke-opacity=\".2\"/><rect x=\"28.49\" y=\"14.08\" width=\"7\" height=\"2\" rx=\"0.08\" /><path d=\"M28.99 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M29.49 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M29.99 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M30.49 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M30.99 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M31.49 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M31.99 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M32.49 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M32.99 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M33.49 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M33.99 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M34.49 14.38v1.4\" stroke-opacity=\".35\"/><path d=\"M34.99 14.38v1.4\" stroke-opacity=\".35\"/><rect x=\"22.94\" y=\"26.09\" width=\"8.1\" height=\"3.3\" rx=\"0.4\" /><rect x=\"22.94\" y=\"28.69\" width=\"8.1\" height=\"0.7\" rx=\"0.2\" /><rect x=\"24.99\" y=\"21.49\" width=\"4\" height=\"2.2\" rx=\"0.15\" fill=\"#C79A6B\"/><rect x=\"22.74\" y=\"18.49\" width=\"8.5\" height=\"8.8\" rx=\"0.15\" fill=\"#A98B5D\" fill-opacity=\".18\" stroke-opacity=\".2\"/><rect x=\"24.59\" y=\"17.18\" width=\"6.35\" height=\"1.3\" rx=\"0.08\" /><circle cx=\"19.34\" cy=\"18.23\" r=\"0.72\" fill=\"#A9B592\" fill-opacity=\".8\"/><rect x=\"11.09\" y=\"21.59\" width=\"5\" height=\"3.4\" rx=\"0.2\" fill=\"#C79A6B\"/><rect x=\"11.49\" y=\"20.24\" width=\"1.4\" height=\"1.2\" rx=\"0.2\" /><rect x=\"11.49\" y=\"25.14\" width=\"1.4\" height=\"1.2\" rx=\"0.2\" /><rect x=\"13.59\" y=\"20.24\" width=\"1.4\" height=\"1.2\" rx=\"0.2\" /><rect x=\"13.59\" y=\"25.14\" width=\"1.4\" height=\"1.2\" rx=\"0.2\" /><rect x=\"34.32\" y=\"23.38\" width=\"1.2\" height=\"4.5\" rx=\"0.08\" /><rect x=\"3.81\" y=\"20.29\" width=\"2.2\" height=\"2.2\" rx=\"0.6\" /><rect x=\"3.81\" y=\"20.29\" width=\"2.2\" height=\"0.5\" rx=\"0.2\" /><rect x=\"4.21\" y=\"22.59\" width=\"1.4\" height=\"1.4\" rx=\"0.15\" fill=\"#C79A6B\"/><rect x=\"3.81\" y=\"24.09\" width=\"2.2\" height=\"2.2\" rx=\"0.6\" /><rect x=\"3.81\" y=\"25.79\" width=\"2.2\" height=\"0.5\" rx=\"0.2\" /><circle cx=\"2.15\" cy=\"18.03\" r=\"0.63\" fill=\"#A9B592\" fill-opacity=\".8\"/><circle cx=\"7.67\" cy=\"28.54\" r=\"0.63\" fill=\"#A9B592\" fill-opacity=\".8\"/><rect x=\"7.76\" y=\"30.55\" width=\"6\" height=\"6.8\" rx=\"0.08\" /><rect x=\"8.06\" y=\"30.85\" width=\"2.55\" height=\"1.3\" rx=\"0.2\" /><rect x=\"10.91\" y=\"30.85\" width=\"2.55\" height=\"1.3\" rx=\"0.2\" /><rect x=\"7.76\" y=\"32.75\" width=\"6\" height=\"4.6\" rx=\"0.2\" fill=\"#A98B5D\" fill-opacity=\".3\"/><rect x=\"6.56\" y=\"32.75\" width=\"8.4\" height=\"6.8\" rx=\"0.15\" fill=\"#A98B5D\" fill-opacity=\".18\" stroke-opacity=\".2\"/><rect x=\"5.41\" y=\"41.95\" width=\"3.8\" height=\"2\" rx=\"0.08\" /><path d=\"M5.91 42.25v1.4\" stroke-opacity=\".35\"/><path d=\"M6.41 42.25v1.4\" stroke-opacity=\".35\"/><path d=\"M6.91 42.25v1.4\" stroke-opacity=\".35\"/><path d=\"M7.41 42.25v1.4\" stroke-opacity=\".35\"/><path d=\"M7.91 42.25v1.4\" stroke-opacity=\".35\"/><path d=\"M8.41 42.25v1.4\" stroke-opacity=\".35\"/><rect x=\"15.16\" y=\"41.35\" width=\"2.6\" height=\"2.6\" rx=\"0.6\" /><rect x=\"15.16\" y=\"43.45\" width=\"2.6\" height=\"0.5\" rx=\"0.2\" /><circle cx=\"2.15\" cy=\"31.4\" r=\"0.63\" fill=\"#A9B592\" fill-opacity=\".8\"/><circle cx=\"3.98\" cy=\"43.1\" r=\"0.63\" fill=\"#A9B592\" fill-opacity=\".8\"/><rect x=\"22.5\" y=\"38.54\" width=\"2\" height=\"1.3\" rx=\"0.55\" /><rect x=\"22.9\" y=\"34.49\" width=\"1.6\" height=\"3.2\" rx=\"0.08\" /><ellipse cx=\"23.7\" cy=\"36.09\" rx=\"0.51\" ry=\"0.51\"/><rect x=\"25.09\" y=\"30.43\" width=\"10.4\" height=\"2\" rx=\"0.08\" fill=\"#8D8A86\"/><rect x=\"27.41\" y=\"30.58\" width=\"1.6\" height=\"1.7\" rx=\"0.08\" /><circle cx=\"27.81\" cy=\"31.03\" r=\".26\"/><circle cx=\"28.61\" cy=\"31.03\" r=\".26\"/><circle cx=\"27.81\" cy=\"31.83\" r=\".26\"/><circle cx=\"28.61\" cy=\"31.83\" r=\".26\"/><rect x=\"31.68\" y=\"30.63\" width=\"1.8\" height=\"1.5\" rx=\"0.08\" /><ellipse cx=\"32.58\" cy=\"31.38\" rx=\"0.48\" ry=\"0.48\"/><rect x=\"28.19\" y=\"42.15\" width=\"1.6\" height=\"1.4\" rx=\"0.08\" /><ellipse cx=\"28.99\" cy=\"42.85\" rx=\"0.45\" ry=\"0.45\"/><rect x=\"27.49\" y=\"39.8\" width=\"2.1\" height=\"2.1\" rx=\"0.08\" /></g><rect x=\"0.75\" y=\"4\" width=\"3\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"8.75\" y=\"4\" width=\"3.5\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"24.5\" y=\"4\" width=\"11.75\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"12.25\" y=\"4.25\" width=\"12.25\" height=\"0.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"0.75\" y=\"4.75\" width=\"0.75\" height=\"3.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"11.25\" y=\"4.75\" width=\"1.5\" height=\"8.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"18\" y=\"4.75\" width=\"0.75\" height=\"8.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"24.5\" y=\"4.75\" width=\"0.5\" height=\"8.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"35.5\" y=\"4.75\" width=\"0.75\" height=\"3.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"0.75\" y=\"12.25\" width=\"0.75\" height=\"4.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"35.5\" y=\"12.25\" width=\"0.75\" height=\"5.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"12.75\" y=\"12.75\" width=\"1.25\" height=\"0.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"16.5\" y=\"12.75\" width=\"1.5\" height=\"0.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"18.75\" y=\"12.75\" width=\"1.5\" height=\"0.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"22.75\" y=\"12.75\" width=\"1.75\" height=\"0.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"1.5\" y=\"16.25\" width=\"11\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"24.5\" y=\"16.25\" width=\"11\" height=\"1\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"8.25\" y=\"17\" width=\"4.25\" height=\"0.25\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"8.5\" y=\"17.25\" width=\"0.5\" height=\"1.25\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"35.5\" y=\"22\" width=\"0.75\" height=\"10\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"8.5\" y=\"27.5\" width=\"0.5\" height=\"3\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"8.25\" y=\"29.5\" width=\"0.25\" height=\"1\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"9\" y=\"29.5\" width=\"6.25\" height=\"1\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"18.25\" y=\"29.5\" width=\"0.5\" height=\"1\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"22.75\" y=\"29.5\" width=\"12.75\" height=\"1\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"4.5\" y=\"29.75\" width=\"3.75\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"5\" y=\"30.5\" width=\"0.25\" height=\"3.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"18\" y=\"30.5\" width=\"0.5\" height=\"6.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"18.5\" y=\"34\" width=\"6.5\" height=\"0.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"18.5\" y=\"34.5\" width=\"0.25\" height=\"2.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"24.5\" y=\"34.5\" width=\"0.5\" height=\"10.25\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"35.5\" y=\"36\" width=\"0.75\" height=\"4\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"25\" y=\"39.25\" width=\"7\" height=\"0.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"35\" y=\"39.25\" width=\"0.5\" height=\"0.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"18\" y=\"39.75\" width=\"0.75\" height=\"5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"5\" y=\"40.25\" width=\"0.25\" height=\"4.5\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"35.5\" y=\"43\" width=\"0.75\" height=\"1.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"4.5\" y=\"44\" width=\"0.5\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"5.25\" y=\"44\" width=\"4\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"14.25\" y=\"44\" width=\"3.75\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"18.75\" y=\"44\" width=\"5.75\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"25\" y=\"44\" width=\"10.5\" height=\"0.75\" rx=\"0\" fill=\"#15233D\" stroke=\"#15233D\" stroke-width=\".04\"/><rect x=\"8.5\" y=\"18.5\" width=\"0.5\" height=\"9\" rx=\"0\" fill=\"#FBF8F2\"/><path d=\"M8.57 18.5V27.5\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M8.93 18.5V27.5\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><rect x=\"5\" y=\"34.25\" width=\"0.25\" height=\"6\" rx=\"0\" fill=\"#FBF8F2\"/><path d=\"M4.95 34.25V40.25\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M5.3 34.25V40.25\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><rect x=\"3.75\" y=\"4\" width=\"5\" height=\"0.75\" rx=\"0\" fill=\"#FBF8F2\"/><path d=\"M3.75 4.2H8.75\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M3.75 4.55H8.75\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><rect x=\"0.75\" y=\"8.25\" width=\"0.75\" height=\"4\" rx=\"0\" fill=\"#FBF8F2\"/><path d=\"M0.95 8.25V12.25\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M1.3 8.25V12.25\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><rect x=\"35.5\" y=\"8.25\" width=\"0.75\" height=\"4\" rx=\"0\" fill=\"#FBF8F2\"/><path d=\"M35.7 8.25V12.25\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M36.05 8.25V12.25\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><rect x=\"9.25\" y=\"44\" width=\"5\" height=\"0.75\" rx=\"0\" fill=\"#FBF8F2\"/><path d=\"M9.25 44.2H14.25\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M9.25 44.55H14.25\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><rect x=\"35.5\" y=\"32\" width=\"0.75\" height=\"4\" rx=\"0\" fill=\"#FBF8F2\"/><path d=\"M35.7 32V36\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M36.05 32V36\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><rect x=\"35.5\" y=\"40\" width=\"0.75\" height=\"3\" rx=\"0\" fill=\"#FBF8F2\"/><path d=\"M35.7 40V43\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M36.05 40V43\" stroke=\"#15233D\" stroke-width=\".1\" fill=\"none\"/><path d=\"M11.25 16.19L8.4 16.19A2.85 2.85 0 0 1 11.25 13.34\" fill=\"none\" stroke=\"#15233D\" stroke-width=\".11\" stroke-opacity=\".7\"/><path d=\"M14.06 12.75L14.06 10.4A2.35 2.35 0 0 1 16.41 12.75\" fill=\"none\" stroke=\"#15233D\" stroke-width=\".11\" stroke-opacity=\".7\"/><path d=\"M20.31 12.75L20.31 10.4A2.35 2.35 0 0 1 22.66 12.75\" fill=\"none\" stroke=\"#15233D\" stroke-width=\".11\" stroke-opacity=\".7\"/><path d=\"M25 16.19L27.85 16.19A2.85 2.85 0 0 0 25 13.34\" fill=\"none\" stroke=\"#15233D\" stroke-width=\".11\" stroke-opacity=\".7\"/><path d=\"M18.19 30.5L18.19 33.35A2.85 2.85 0 0 1 15.34 30.5\" fill=\"none\" stroke=\"#15233D\" stroke-width=\".11\" stroke-opacity=\".7\"/><path d=\"M18 39.69L15.65 39.69A2.35 2.35 0 0 1 18 37.34\" fill=\"none\" stroke=\"#15233D\" stroke-width=\".11\" stroke-opacity=\".7\"/><path d=\"M34.94 39.75L34.94 42.6A2.85 2.85 0 0 1 32.09 39.75\" fill=\"none\" stroke=\"#15233D\" stroke-width=\".11\" stroke-opacity=\".7\"/><rect x=\"35.76\" y=\"18\" width=\"0.24\" height=\"4\" rx=\"0\" fill=\"#7a5630\"/><path d=\"M1.25 17.13L8.25 17.13\" stroke=\"#15233D\" stroke-width=\".26\"/><path d=\"M1.25 29.44L8.25 29.44\" stroke=\"#15233D\" stroke-width=\".26\"/><path d=\"M1.25 17.13L1.25 29.38\" stroke=\"#15233D\" stroke-width=\".26\"/><path d=\"M1.25 30.5L4.5 30.5\" stroke=\"#15233D\" stroke-width=\".26\"/><path d=\"M1.25 44L4.5 44\" stroke=\"#15233D\" stroke-width=\".26\"/><path d=\"M1.25 30.5L1.25 44\" stroke=\"#15233D\" stroke-width=\".26\"/><path d=\"M12.33 1.25L24.58 1.25\" stroke=\"#15233D\" stroke-width=\".26\"/><path d=\"M12.33 1.25L12.33 4\" stroke=\"#15233D\" stroke-width=\".26\"/><path d=\"M24.55 1.25L24.55 4\" stroke=\"#15233D\" stroke-width=\".26\"/><rect x=\"1.75\" y=\"9.17\" width=\"9.41\" height=\"2.53\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"6.46\" y=\"10.34\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"1.1\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Bedroom 2</text><text x=\"6.46\" y=\"11.43\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.92\" fill=\"#15233D\" fill-opacity=\".78\">11'0&quot; × 11'6&quot;</text><rect x=\"12.95\" y=\"7.88\" width=\"4.87\" height=\"1.73\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"15.38\" y=\"8.65\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.75\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Bathroom 2</text><text x=\"15.38\" y=\"9.43\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.63\" fill=\"#15233D\" fill-opacity=\".78\">5'0&quot; × 8'0&quot;</text><rect x=\"18.94\" y=\"7.8\" width=\"5.41\" height=\"1.91\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"21.64\" y=\"8.65\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.83\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Bathroom 3</text><text x=\"21.64\" y=\"9.5\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.7\" fill=\"#15233D\" fill-opacity=\".78\">5'9&quot; × 8'0&quot;</text><rect x=\"25.24\" y=\"9.17\" width=\"10.13\" height=\"2.53\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"30.3\" y=\"10.34\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"1.1\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Bedroom 3</text><text x=\"30.3\" y=\"11.43\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.92\" fill=\"#15233D\" fill-opacity=\".78\">11'0&quot; × 11'6&quot;</text><rect x=\"16.9\" y=\"14.77\" width=\"3.19\" height=\"0.83\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"18.5\" y=\"15.38\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.55\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Passage 1</text><rect x=\"14.15\" y=\"22.02\" width=\"11.73\" height=\"2.53\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"20.02\" y=\"23.18\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"1.1\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Living and dining</text><text x=\"20.02\" y=\"24.27\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.92\" fill=\"#15233D\" fill-opacity=\".78\">21'9&quot; × 12'0&quot;</text><rect x=\"31.29\" y=\"22.55\" width=\"4.08\" height=\"1.47\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"33.33\" y=\"23.18\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.64\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Foyer</text><text x=\"33.33\" y=\"23.86\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.54\" fill=\"#15233D\" fill-opacity=\".78\">4'6&quot; × 12'0&quot;</text><rect x=\"1.45\" y=\"22.08\" width=\"6.92\" height=\"2.41\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"4.91\" y=\"23.18\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"1.05\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Deck</text><text x=\"4.91\" y=\"24.23\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.88\" fill=\"#15233D\" fill-opacity=\".78\">7'6&quot; × 12'0&quot;</text><rect x=\"20.18\" y=\"31.78\" width=\"3.17\" height=\"0.83\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"21.77\" y=\"32.38\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.55\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Passage 2</text><rect x=\"5.8\" y=\"35.98\" width=\"11.73\" height=\"2.53\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"11.66\" y=\"37.15\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"1.1\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Master bedroom</text><text x=\"11.66\" y=\"38.24\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.92\" fill=\"#15233D\" fill-opacity=\".78\">13'0&quot; × 13'6&quot;</text><rect x=\"1.76\" y=\"36.84\" width=\"2.6\" height=\"0.83\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"3.06\" y=\"37.44\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.55\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Balcony</text><rect x=\"19\" y=\"38.28\" width=\"5.35\" height=\"1.89\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"21.68\" y=\"39.12\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.82\" fill=\"#15233D\" textLength=\"5.05\" lengthAdjust=\"spacingAndGlyphs\">Master bathroom</text><text x=\"21.68\" y=\"39.96\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.69\" fill=\"#15233D\" fill-opacity=\".78\">5'9&quot; × 9'0&quot;</text><rect x=\"25.24\" y=\"33.49\" width=\"10.13\" height=\"2.53\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"30.3\" y=\"34.66\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"1.1\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Kitchen</text><text x=\"30.3\" y=\"35.75\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.92\" fill=\"#15233D\" fill-opacity=\".78\">10'6&quot; × 9'0&quot;</text><rect x=\"27.07\" y=\"41.18\" width=\"6.48\" height=\"1.4\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"30.3\" y=\"41.77\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.61\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Utility</text><text x=\"30.3\" y=\"42.42\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-size=\"0.51\" fill=\"#15233D\" fill-opacity=\".78\">10'6&quot; × 4'0&quot;</text><rect x=\"16.28\" y=\"2.28\" width=\"4.32\" height=\"0.83\" rx=\".35\" fill=\"#FBF8F2\" fill-opacity=\".88\"/><text x=\"18.44\" y=\"2.88\" text-anchor=\"middle\" font-family=\"Jost,sans-serif\" font-weight=\"500\" font-size=\"0.55\" fill=\"#15233D\" lengthAdjust=\"spacingAndGlyphs\">Service ledge</text></svg>"
+     },
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/prestige-beverly-hills/f046.jpg",
+      "alt": "Floor plan: Type A, 1,796 sft",
+      "lazy": false
+     }
+    ]
+   },
+   {
+    "label": "Type B",
+    "sub": "3 BHK · 1,874 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/prestige-beverly-hills/f047.jpg",
+      "alt": "Floor plan: Type B, 1,874 sft",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Type C",
+    "sub": "3 BHK · 2,124 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/prestige-beverly-hills/f048.jpg",
+      "alt": "Floor plan: Type C, 2,124 sft",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Type D",
+    "sub": "3 BHK · 2,124 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/prestige-beverly-hills/f049.jpg",
+      "alt": "Floor plan: Type D, 2,124 sft",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Type E",
+    "sub": "4 BHK · 2,708 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/prestige-beverly-hills/f050.jpg",
+      "alt": "Floor plan: Type E, 2,708 sft",
+      "lazy": true
+     }
+    ]
+   },
+   {
+    "label": "Type F",
+    "sub": "4 BHK · 2,708 sft",
+    "views": [
+     {
+      "k": "br",
+      "label": "Brochure plan",
+      "img": "/assets/projects/prestige-beverly-hills/f051.jpg",
+      "alt": "Floor plan: Type F, 2,708 sft",
+      "lazy": true
+     }
+    ]
+   }
+  ],
+  "note": "Plans and sizes as in the developer’s brochure. The 2D and 3D plans are redrawn from it, with furniture as a design idea; confirm the final plan and area with our team before booking."
+ },
+ "walk": {
+  "cfg": {
+   "three": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+   "scene": "/assets/js/home3d.js",
+   "light": 5,
+   "exposure": 1.22,
+   "style": "base",
+   "lightmap": "/assets/projects/prestige-beverly-hills/walk-0/lightmap",
+   "env": false,
+   "mirrors": {},
+   "start": "living-and-dining",
+   "order": [
+    "living-and-dining",
+    "deck",
+    "master-bedroom",
+    "master-bathroom",
+    "balcony",
+    "kitchen",
+    "bedroom-2",
+    "bathroom-2",
+    "bathroom-3",
+    "bedroom-3"
+   ],
+   "film": [
+    "living-and-dining",
+    "foyer",
+    "deck",
+    "master-bedroom",
+    "master-bathroom",
+    "balcony",
+    "kitchen",
+    "bedroom-2",
+    "bathroom-2",
+    "bathroom-3",
+    "bedroom-3"
+   ],
+   "stops": {
+    "bedroom-2": {
+     "name": "Bedroom 2",
+     "x": 9.82,
+     "z": 13.11,
+     "yaw": 338
+    },
+    "bathroom-2": {
+     "name": "Bathroom 2",
+     "x": 15.3,
+     "z": 11.38,
+     "yaw": 2
+    },
+    "bathroom-3": {
+     "name": "Bathroom 3",
+     "x": 21.56,
+     "z": 11.38,
+     "yaw": 2
+    },
+    "bedroom-3": {
+     "name": "Bedroom 3",
+     "x": 26.86,
+     "z": 13.11,
+     "yaw": 72
+    },
+    "living-and-dining": {
+     "name": "Living and dining",
+     "x": 17.69,
+     "z": 23.13,
+     "yaw": 246
+    },
+    "foyer": {
+     "name": "Foyer",
+     "x": 34.34,
+     "z": 21.13,
+     "yaw": 218
+    },
+    "deck": {
+     "name": "Deck",
+     "x": 7.29,
+     "z": 23.11,
+     "yaw": 266
+    },
+    "master-bedroom": {
+     "name": "Master bedroom",
+     "x": 15.06,
+     "z": 32.75,
+     "yaw": 246
+    },
+    "balcony": {
+     "name": "Balcony",
+     "x": 3.75,
+     "z": 37.25,
+     "yaw": 270
+    },
+    "master-bathroom": {
+     "name": "Master bathroom",
+     "x": 20.05,
+     "z": 38.69,
+     "yaw": 102
+    },
+    "kitchen": {
+     "name": "Kitchen",
+     "x": 32.29,
+     "z": 37.7,
+     "yaw": 44
+    }
+   },
+   "links": {
+    "Passage 1": [
+     [
+      "bedroom-2",
+      11.88,
+      14.75
+     ],
+     [
+      "bathroom-2",
+      15.25,
+      13
+     ],
+     [
+      "bathroom-3",
+      21.5,
+      13
+     ],
+     [
+      "bedroom-3",
+      24.75,
+      14.75
+     ]
+    ],
+    "Deck": [
+     [
+      "living-and-dining",
+      8.75,
+      23
+     ]
+    ],
+    "Living and dining": [
+     [
+      "deck",
+      8.75,
+      23
+     ],
+     [
+      "master-bedroom",
+      16.75,
+      30
+     ]
+    ],
+    "Master bedroom": [
+     [
+      "living-and-dining",
+      16.75,
+      30
+     ],
+     [
+      "master-bathroom",
+      18.38,
+      38.5
+     ],
+     [
+      "balcony",
+      5.13,
+      37.25
+     ]
+    ],
+    "Master bathroom": [
+     [
+      "master-bedroom",
+      18.38,
+      38.5
+     ]
+    ],
+    "Balcony": [
+     [
+      "master-bedroom",
+      5.13,
+      37.25
+     ]
+    ],
+    "Passage 2": [
+     [
+      "living-and-dining",
+      20.75,
+      30
+     ]
+    ],
+    "Utility": [
+     [
+      "kitchen",
+      33.5,
+      39.5
+     ]
+    ]
+   },
+   "cube": [
+    20.02,
+    5.6,
+    23.29
+   ]
+  },
+  "scripts": [
+   "/assets/js/plan-runtime.js",
+   "/assets/projects/prestige-beverly-hills/plan-0.js"
+  ],
+  "aria": "3D walkthrough",
+  "poster": {
+   "url": "/assets/projects/prestige-beverly-hills/walk-0/poster.jpg"
+  },
+  "note": "Type A, 1,796 sft, built to scale from the developer’s plan. Furniture and finishes are a design idea; the real finishes will differ."
+ },
+ "price": {
+  "units": [
+   {
+    "sft": 1796,
+    "home": "Type A · 3 BHK",
+    "bhk": "3 BHK"
+   },
+   {
+    "sft": 1874,
+    "home": "Type B · 3 BHK",
+    "bhk": "3 BHK"
+   },
+   {
+    "sft": 2124,
+    "home": "Type C · 3 BHK",
+    "bhk": "3 BHK"
+   },
+   {
+    "sft": 2124,
+    "home": "Type D · 3 BHK",
+    "bhk": "3 BHK"
+   },
+   {
+    "sft": 2708,
+    "home": "Type E · 4 BHK",
+    "bhk": "4 BHK"
+   },
+   {
+    "sft": 2708,
+    "home": "Type F · 4 BHK",
+    "bhk": "4 BHK"
+   }
+  ],
+  "rate": 10000,
+  "min": 3000,
+  "gst": true,
+  "label": "Sample rate, for layout only"
+ },
+ "gallery": [
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p011-007.jpeg",
+   "cap": "From the brochure, page 11",
+   "alt": "Prestige Beverly Hills, photo 1",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p002-001.jpeg",
+   "cap": "From the brochure, page 2",
+   "alt": "Prestige Beverly Hills, photo 2",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p003-002.jpeg",
+   "cap": "From the brochure, page 3",
+   "alt": "Prestige Beverly Hills, photo 3",
+   "lazy": false
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p005-003.jpeg",
+   "cap": "From the brochure, page 5",
+   "alt": "Prestige Beverly Hills, photo 4",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p006-004.jpeg",
+   "cap": "From the brochure, page 6",
+   "alt": "Prestige Beverly Hills, photo 5",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p012-008.jpeg",
+   "cap": "From the brochure, page 12",
+   "alt": "Prestige Beverly Hills, photo 6",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p014-009.jpeg",
+   "cap": "From the brochure, page 14",
+   "alt": "Prestige Beverly Hills, photo 7",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p015-010.jpeg",
+   "cap": "From the brochure, page 15",
+   "alt": "Prestige Beverly Hills, photo 8",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p018-012.jpeg",
+   "cap": "From the brochure, page 18",
+   "alt": "Prestige Beverly Hills, photo 9",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p019-013.jpeg",
+   "cap": "From the brochure, page 19",
+   "alt": "Prestige Beverly Hills, photo 10",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p021-014.jpeg",
+   "cap": "From the brochure, page 21",
+   "alt": "Prestige Beverly Hills, photo 11",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p022-015.jpeg",
+   "cap": "From the brochure, page 22",
+   "alt": "Prestige Beverly Hills, photo 12",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p023-016.jpeg",
+   "cap": "From the brochure, page 23",
+   "alt": "Prestige Beverly Hills, photo 13",
+   "lazy": true
+  },
+  {
+   "src": "/assets/projects/prestige-beverly-hills/p024-017.jpeg",
+   "cap": "From the brochure, page 24",
+   "alt": "Prestige Beverly Hills, photo 14",
+   "lazy": true
+  }
+ ],
+ "amenities": {
+  "kind": "list",
+  "items": [
+   "Clubhouse",
+   "Swimming Pool",
+   "Gym",
+   "Jogging Track",
+   "Cricket",
+   "Skating",
+   "Kids Play",
+   "Play Area",
+   "Pet Park",
+   "Badminton",
+   "Squash",
+   "Indoor Games",
+   "Banquet",
+   "Squash Court",
+   "Club House",
+   "Tennis",
+   "Basketball",
+   "Table Tennis",
+   "Billiards",
+   "Mini Theatre",
+   "Theatre",
+   "Spa",
+   "Convenience Store",
+   "Garden"
+  ]
+ },
+ "master": {
+  "kind": "one",
+  "img": "/assets/projects/prestige-beverly-hills/f045.jpg",
+  "w": 1500,
+  "h": 956,
+  "alt": "Prestige Beverly Hills master plan"
+ },
+ "location": {
+  "h": [
+   "In ",
+   "Kokapet."
+  ],
+  "addr": "Kokapet, Hyderabad",
+  "title": "Map showing Prestige Beverly Hills",
+  "q": "Prestige Beverly Hills, Kokapet, Hyderabad",
+  "z": 16
+ },
+ "mbar": "https://wa.me/919989860099?text=Hello%20GoRealty%2C%20I%20would%20like%20details%20of%20Prestige%20Beverly%20Hills."
+}
