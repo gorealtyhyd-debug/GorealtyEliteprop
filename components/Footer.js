@@ -1,5 +1,6 @@
 /* Site footer. home: links point at sections of the home page itself. */
 import Link from 'next/link';
+import { SEO_COLLECTIONS } from '@/lib/seoCollections';
 
 export default function Footer({ home = false, credit = 'Film and representative photography: Pexels · Project photographs © respective developers', className = '' }) {
   const h = id => (home ? '#' : '/#') + id;
@@ -17,6 +18,14 @@ export default function Footer({ home = false, credit = 'Film and representative
         <div><H4>Offices</H4><ul>{['Hyderabad — Nanakramguda', 'Bangalore — Electronic City', 'Dubai — NRI desk', 'USA — Cumming, GA'].map(t => <li key={t} className="mb-[9px]">{t}</li>)}</ul></div>
         <div><H4>Follow</H4><ul>{follow.map(([u, t]) => <li key={t} className="mb-[9px]"><a href={u} target="_blank" rel="noopener" className="hover:text-paper">{t}</a></li>)}</ul></div>
       </div>
+      <nav aria-label="Hyderabad real estate corridors" className="px-gx py-5 border-t border-[rgba(251,248,242,.08)]">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[12px] text-[rgba(251,248,242,.58)]">
+          <span className="text-[10px] tracking-[.26em] uppercase text-brass-lt">Hyderabad Guides</span>
+          {SEO_COLLECTIONS.map(c => (
+            <Link key={c.slug} href={`/hyderabad/${c.slug}`} className="hover:text-paper transition-colors duration-200">{c.shortLabel}</Link>
+          ))}
+        </div>
+      </nav>
       <div className="flex justify-between flex-wrap gap-4 px-gx pt-[22px] pb-7 border-t border-[rgba(251,248,242,.1)] text-[11px] tracking-[.06em] text-[rgba(251,248,242,.45)]">
         <span>© 2026 GoRealty Property Hub LLP</span>
         <span>{credit}</span>

@@ -14,14 +14,45 @@ import Walk from '@/components/project/Walk';
 import Gallery from '@/components/project/Gallery';
 import Amenities from '@/components/project/Amenities';
 import { AmenityList, Related, Location, Similar, MBar } from '@/components/project/Sections';
+import { buildMetadata, breadcrumbSchema, projectSchema, jsonLdScript } from '@/lib/seo';
 
 export function generateStaticParams() {
   return projectSlugs().map(slug => ({ slug }));
 }
 
+function trimMeta(text, max) {
+  const s = (text || '').replace(/\s+/g, ' ').trim();
+  if (s.length <= max) return s;
+  const cut = s.slice(0, max - 1);
+  const idx = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf(' '));
+  return (idx > max * 0.6 ? cut.slice(0, idx) : cut).replace(/[.,;:\s-]+$/, '') + '…';
+}
+
 export async function generateMetadata({ params }) {
   const p = getProject((await params).slug);
-  return p ? { title: p.title, description: p.description } : {};
+  if (!p) return {};
+  const locality = p.loc || (p.hero?.by || '').split('·')[1]?.split(',')[0]?.trim() || 'Hyderabad';
+  const homes = p.hero?.facts?.find(f => f[0] === 'Homes')?.[1] || '';
+  const idealTitle = p.title && p.title.length <= 60
+    ? p.title
+    : (homes && `${p.name} — ${homes} ${locality} | GoRealty`.length <= 60
+      ? `${p.name} — ${homes} ${locality} | GoRealty`
+      : trimMeta(`${p.name}, ${locality} | GoRealty`, 60));
+  const idealDesc = trimMeta(p.description, 158);
+  return buildMetadata({
+    title: idealTitle,
+    description: idealDesc,
+    path: `/${p.slug}`,
+    image: p.hero?.img,
+    keywords: [
+      p.name,
+      `${p.name} ${locality}`,
+      homes ? `${homes} in ${locality}` : `apartments in ${locality}`,
+      `${p.name} price floor plan`,
+      `new launch in ${locality}`,
+      'RERA approved projects Hyderabad',
+    ],
+  });
 }
 export const viewport = { themeColor: '#0C1628' };
 
@@ -40,10 +71,20 @@ export default async function ProjectPage({ params }) {
 function Project({ slug }) {
   const p = getProject(slug);
   if (!p) notFound();
+  const listPath = p.type === 'villas' ? '/villas' : '/apartments';
+  const listName = p.type === 'villas' ? 'Villas' : 'Apartments';
+  const crumbs = breadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: listName, path: listPath },
+    { name: p.name, path: `/${p.slug}` },
+  ]);
+  const listingSchema = projectSchema(p);
   /* what walk.js and the calculator know of the project (the old window.PROJECT) */
   const project = { name: p.name, sample: true, gst: 5, units: (p.price?.units || []).map(u => ({ sft: u.sft, bhk: u.bhk })), bands: p.price?.bands || [] };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(crumbs) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(listingSchema) }} />
       <Header light current="projects" />
       <main className="[--gap:clamp(76px,8.5vw,124px)]">
         <Hero hero={p.hero} type={p.type} gen={p.kind !== 'cinq'} />

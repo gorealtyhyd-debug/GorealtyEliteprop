@@ -9,8 +9,25 @@ import Projects from '@/components/home/Projects';
 import Process from '@/components/home/Process';
 import Partners from '@/components/home/Partners';
 import Reviews from '@/components/home/Reviews';
+import Faq from '@/components/home/Faq';
 import Enquire from '@/components/home/Enquire';
 import HomeMotion from '@/components/home/HomeMotion';
+import { buildMetadata } from '@/lib/seo';
+
+export const metadata = buildMetadata({
+  title: 'GoRealty Property Hub — Real Estate Advisory, Hyderabad',
+  description:
+    'Trusted real estate company in Hyderabad for RERA-approved 3 & 4 BHK apartments, new launches in Kokapet & Neopolis, luxury villas & NRI advisory.',
+  path: '/',
+  keywords: [
+    'real estate company near me',
+    'real estate firm near me',
+    '3 BHK apartment for sale in Hyderabad',
+    'new launch in Kokapet',
+    'new launch in Neopolis',
+    'luxury apartments Financial District Hyderabad',
+  ],
+});
 
 export default function Home() {
   return (
@@ -26,6 +43,7 @@ export default function Home() {
         <Process />
         <Partners />
         <Reviews />
+        <Faq />
         <Enquire />
       </main>
       <Footer home credit="Film and photography: Pexels · Project photographs © respective developers · City photography: Wikimedia Commons (CC BY-SA)" />

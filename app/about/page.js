@@ -4,11 +4,21 @@ import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import CountUp from '@/components/about/CountUp';
+import { buildMetadata, breadcrumbSchema, jsonLdScript } from '@/lib/seo';
 
-export const metadata = {
-  title: 'About GoRealty — Four promises, kept every time',
-  description: 'GoRealty Property Hub is a Hyderabad real estate advisory founded by FinTech professionals. Four promises: verified projects only, numbers before adjectives, fewer better options, and support after the sale.',
-};
+export const metadata = buildMetadata({
+  title: 'About GoRealty — Real Estate Advisory Firm, Hyderabad',
+  description:
+    'FinTech-founded real estate advisory firm in Nanakramguda, Hyderabad. RERA-verified projects, registry data, Dubai NRI desk & full after-sales care.',
+  path: '/about',
+  keywords: [
+    'real estate company near me',
+    'real estate firm near me Hyderabad',
+    'GoRealty Property Hub Nanakramguda',
+    'property advisory firm Financial District',
+  ],
+  image: '/assets/img/stock/10647324.jpg',
+});
 export const viewport = { themeColor: '#0C1628' };
 
 /* shared looks */
@@ -52,8 +62,13 @@ const TEAM = [
 ];
 
 export default function About() {
+  const crumbs = breadcrumbSchema([
+    { name: 'Home', path: '/' },
+    { name: 'About GoRealty', path: '/about' },
+  ]);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdScript(crumbs) }} />
       <Header light current="about" />
       <main className="relative overflow-hidden bg-paper text-ink">
         {/* hero */}
